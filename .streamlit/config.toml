@@ -1,0 +1,5 @@
+[theme]
+# A custom theme defaults to light, so set dark explicitly
+base = "dark"
+# Accent for sidebar filter chips, toggles and buttons (Streamlit's default is red)
+primaryColor = "#5aa2ff"
