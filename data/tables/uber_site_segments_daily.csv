@@ -1,0 +1,1168 @@
+session_date,metro,segment,sessions,kwh,revenue,drivers,first_sessions
+2025-08-19,Los Angeles / OC,Existing general users,2776,88957.454,45323.27,2658,0
+2025-08-19,Los Angeles / OC,New general users,92,2725.48,1478.27,87,0
+2025-08-19,Rest of CA,Existing general users,3465,112230.612,57146.12,3303,0
+2025-08-19,Rest of CA,New general users,118,3844.701,2066.94,118,0
+2025-08-19,SF Bay Area,Existing general users,1854,60723.578,30879.23,1759,0
+2025-08-19,SF Bay Area,New general users,67,2200.895,1105.36,64,0
+2025-08-19,San Diego,Existing general users,1217,39182.05,20234.75,1164,0
+2025-08-19,San Diego,New general users,38,1297.85,682.87,35,0
+2025-08-20,Los Angeles / OC,Existing general users,2929,96732.586,48956.44,2790,0
+2025-08-20,Los Angeles / OC,New general users,106,3179.069,1493.04,99,0
+2025-08-20,Rest of CA,Existing general users,3385,109820.474,56182.07,3225,0
+2025-08-20,Rest of CA,New general users,126,4118.161,1985.56,121,0
+2025-08-20,SF Bay Area,Existing general users,1885,61341.47,31165.29,1813,0
+2025-08-20,SF Bay Area,New general users,48,1638.21,922.93,48,0
+2025-08-20,San Diego,Existing general users,1290,41859.114,21381.69,1236,0
+2025-08-20,San Diego,New general users,35,1118.699,550.51,32,0
+2025-08-21,Los Angeles / OC,Existing general users,2920,94228.996,47901.2,2789,0
+2025-08-21,Los Angeles / OC,New general users,85,2639.672,1321.9,81,0
+2025-08-21,Rest of CA,Existing general users,3452,111247.773,57389.6,3298,0
+2025-08-21,Rest of CA,New general users,131,4323.314,2017.62,123,0
+2025-08-21,SF Bay Area,Existing general users,1873,61312.177,31174.35,1774,0
+2025-08-21,SF Bay Area,New general users,68,2329.846,1146.86,65,0
+2025-08-21,San Diego,Existing general users,1235,39506.564,19891.69,1167,0
+2025-08-21,San Diego,New general users,36,1142.509,646.37,36,0
+2025-08-22,Los Angeles / OC,Existing general users,2987,97673.213,49951.159999999996,2848,0
+2025-08-22,Los Angeles / OC,New general users,91,2987.777,1427.3799999999999,85,0
+2025-08-22,Rest of CA,Existing general users,3305,105526.448,53687.73,3153,0
+2025-08-22,Rest of CA,New general users,99,3156.083,1630.96,95,0
+2025-08-22,SF Bay Area,Existing general users,1852,59738.406,30055.81,1773,0
+2025-08-22,SF Bay Area,New general users,74,2394.419,1255.11,70,0
+2025-08-22,San Diego,Existing general users,1240,40940.731999999996,21138.74,1183,0
+2025-08-22,San Diego,New general users,40,1461.598,689.16,39,0
+2025-08-23,Los Angeles / OC,Existing general users,2867,91820.498,47082.21,2708,0
+2025-08-23,Los Angeles / OC,New general users,85,2486.563,1133.05,81,0
+2025-08-23,Rest of CA,Existing general users,3285,106483.495,54200.69,3142,0
+2025-08-23,Rest of CA,New general users,99,3144.956,1565.46,97,0
+2025-08-23,SF Bay Area,Existing general users,1836,59919.162,30991.12,1753,0
+2025-08-23,SF Bay Area,New general users,56,1803.049,902.13,54,0
+2025-08-23,San Diego,Existing general users,1212,39485.56,19852.24,1163,0
+2025-08-23,San Diego,New general users,34,1139.843,559.13,33,0
+2025-08-24,Los Angeles / OC,Existing general users,2892,92364.757,47251.56,2780,0
+2025-08-24,Los Angeles / OC,New general users,81,2910.1259999999997,1415.12,78,0
+2025-08-24,Rest of CA,Existing general users,3235,104417.786,53110.9,3090,0
+2025-08-24,Rest of CA,New general users,99,3260.412,1528.11,95,0
+2025-08-24,SF Bay Area,Existing general users,1786,58493.86,30590.77,1704,0
+2025-08-24,SF Bay Area,New general users,70,2283.017,1227.91,67,0
+2025-08-24,San Diego,Existing general users,1170,38489.516,20006.48,1125,0
+2025-08-24,San Diego,New general users,39,1226.888,630.13,38,0
+2025-08-25,Los Angeles / OC,Existing general users,2862,91609.343,46211.03,2744,0
+2025-08-25,Los Angeles / OC,New general users,75,2511.489,1333.36,73,0
+2025-08-25,Rest of CA,Existing general users,3363,109535.549,56527.06,3204,0
+2025-08-25,Rest of CA,New general users,112,4172.865,2185.2,109,0
+2025-08-25,SF Bay Area,Existing general users,1924,63316.49,32420.56,1822,0
+2025-08-25,SF Bay Area,New general users,64,2063.613,1080.08,62,0
+2025-08-25,San Diego,Existing general users,1212,39218.885,19818.34,1156,0
+2025-08-25,San Diego,New general users,45,1596.493,717.47,41,0
+2025-08-26,Los Angeles / OC,Existing general users,2864,93857.601,48422.78,2738,0
+2025-08-26,Los Angeles / OC,New general users,103,2982.7110000000002,1393.21,99,0
+2025-08-26,Rest of CA,Existing general users,3432,109498.514,55313.85,3262,0
+2025-08-26,Rest of CA,New general users,118,3729.835,1783.55,116,0
+2025-08-26,SF Bay Area,Existing general users,1868,60342.038,30404.81,1778,0
+2025-08-26,SF Bay Area,New general users,62,2049.482,1071.59,59,0
+2025-08-26,San Diego,Existing general users,1223,40116.885,20559.58,1172,0
+2025-08-26,San Diego,New general users,31,1071.405,515.41,29,0
+2025-08-27,Los Angeles / OC,Existing general users,2932,96031.691,48611.73,2793,0
+2025-08-27,Los Angeles / OC,New general users,102,3368.448,1774.0,100,0
+2025-08-27,Rest of CA,Existing general users,3343,107957.399,54809.16,3211,0
+2025-08-27,Rest of CA,New general users,91,3142.817,1621.01,88,0
+2025-08-27,SF Bay Area,Existing general users,1899,61758.762,31480.86,1806,0
+2025-08-27,SF Bay Area,New general users,53,1513.329,719.55,51,0
+2025-08-27,San Diego,Existing general users,1209,40627.551,21067.12,1143,0
+2025-08-27,San Diego,New general users,42,1407.652,703.94,40,0
+2025-08-28,Los Angeles / OC,Existing general users,2925,95961.066,48685.44,2780,0
+2025-08-28,Los Angeles / OC,New general users,100,3361.572,1735.17,97,0
+2025-08-28,Rest of CA,Existing general users,3423,110448.906,57332.45,3266,0
+2025-08-28,Rest of CA,New general users,120,3711.551,1862.24,116,0
+2025-08-28,SF Bay Area,Existing general users,1854,59901.027,30852.12,1780,0
+2025-08-28,SF Bay Area,New general users,58,1899.224,971.14,54,0
+2025-08-28,San Diego,Existing general users,1254,40092.806,20560.0,1194,0
+2025-08-28,San Diego,New general users,31,989.035,564.68,29,0
+2025-08-29,Los Angeles / OC,Existing general users,3027,98413.489,50010.75,2902,0
+2025-08-29,Los Angeles / OC,New general users,97,3163.033,1593.8,91,0
+2025-08-29,Rest of CA,Existing general users,3438,112566.757,57480.2,3282,0
+2025-08-29,Rest of CA,New general users,117,4232.091,1960.93,111,0
+2025-08-29,SF Bay Area,Existing general users,1902,61939.468,30964.72,1807,0
+2025-08-29,SF Bay Area,New general users,63,1968.463,1055.82,59,0
+2025-08-29,San Diego,Existing general users,1286,40932.355,20799.05,1214,0
+2025-08-29,San Diego,New general users,33,1032.628,553.58,31,0
+2025-08-30,Los Angeles / OC,Existing general users,2919,94519.007,48777.39,2807,0
+2025-08-30,Los Angeles / OC,New general users,95,2979.646,1384.17,92,0
+2025-08-30,Rest of CA,Existing general users,3444,110303.036,56314.95,3277,0
+2025-08-30,Rest of CA,New general users,120,3945.572,2138.36,114,0
+2025-08-30,SF Bay Area,Existing general users,1785,59131.8,30160.64,1714,0
+2025-08-30,SF Bay Area,New general users,66,2241.946,1264.38,63,0
+2025-08-30,San Diego,Existing general users,1225,38895.806,19757.31,1174,0
+2025-08-30,San Diego,New general users,37,1157.164,490.39,36,0
+2025-08-31,Los Angeles / OC,Existing general users,2838,92455.371,45978.14,2712,0
+2025-08-31,Los Angeles / OC,New general users,85,2999.246,1540.91,82,0
+2025-08-31,Rest of CA,Existing general users,3229,105012.007,52770.69,3088,0
+2025-08-31,Rest of CA,New general users,109,3252.358,1574.96,105,0
+2025-08-31,SF Bay Area,Existing general users,1764,57347.335,29957.15,1681,0
+2025-08-31,SF Bay Area,New general users,62,2050.587,1011.45,61,0
+2025-08-31,San Diego,Existing general users,1242,39909.375,20401.16,1184,0
+2025-08-31,San Diego,New general users,36,1060.706,550.95,36,0
+2025-09-01,Los Angeles / OC,Existing general users,2932,94927.917,48321.56,2795,0
+2025-09-01,Los Angeles / OC,New general users,95,3109.22,1568.02,90,0
+2025-09-01,Rest of CA,Existing general users,3447,111066.893,56680.62,3285,0
+2025-09-01,Rest of CA,New general users,100,3039.432,1493.83,95,0
+2025-09-01,SF Bay Area,Existing general users,1850,60341.325,30916.64,1789,0
+2025-09-01,SF Bay Area,New general users,74,2467.545,1235.95,72,0
+2025-09-01,San Diego,Existing general users,1235,40118.356,20676.96,1159,0
+2025-09-01,San Diego,New general users,40,1457.171,665.54,40,0
+2025-09-02,Los Angeles / OC,Existing general users,2945,95679.215,48442.08,2800,0
+2025-09-02,Los Angeles / OC,New general users,97,2875.148,1538.1,93,0
+2025-09-02,Rest of CA,Existing general users,3466,112295.142,57632.97,3311,0
+2025-09-02,Rest of CA,New general users,118,4376.824,2088.38,115,0
+2025-09-02,SF Bay Area,Existing general users,1859,59535.214,30698.89,1778,0
+2025-09-02,SF Bay Area,New general users,76,2238.533,1103.46,71,0
+2025-09-02,San Diego,Existing general users,1210,39519.28,20252.16,1159,0
+2025-09-02,San Diego,New general users,36,1199.829,580.47,32,0
+2025-09-03,Los Angeles / OC,Existing general users,3006,98624.695,50079.34,2860,0
+2025-09-03,Los Angeles / OC,New general users,102,3171.863,1486.8,95,0
+2025-09-03,Rest of CA,Existing general users,3365,107548.83,54561.78,3214,0
+2025-09-03,Rest of CA,New general users,96,3432.932,1580.01,94,0
+2025-09-03,SF Bay Area,Existing general users,1931,62653.433,32273.94,1842,0
+2025-09-03,SF Bay Area,New general users,60,1845.581,912.67,57,0
+2025-09-03,San Diego,Existing general users,1259,39111.812,20040.7,1204,0
+2025-09-03,San Diego,New general users,37,1405.561,671.48,35,0
+2025-09-04,Los Angeles / OC,Existing general users,3063,98248.302,49739.5,2916,0
+2025-09-04,Los Angeles / OC,New general users,87,2806.494,1498.6399999999999,85,0
+2025-09-04,Rest of CA,Existing general users,3508,114040.323,57543.31,3352,0
+2025-09-04,Rest of CA,New general users,128,4109.396,2091.28,123,0
+2025-09-04,SF Bay Area,Existing general users,1892,60788.579,30809.15,1794,0
+2025-09-04,SF Bay Area,New general users,68,2323.524,1104.72,66,0
+2025-09-04,San Diego,Existing general users,1277,41162.905,21263.34,1216,0
+2025-09-04,San Diego,New general users,38,1145.231,556.68,38,0
+2025-09-05,Los Angeles / OC,Existing general users,2929,95820.908,49772.73,2802,0
+2025-09-05,Los Angeles / OC,New general users,96,3273.123,1694.36,90,0
+2025-09-05,Rest of CA,Existing general users,3440,111467.283,56176.69,3290,0
+2025-09-05,Rest of CA,New general users,117,3844.753,1938.39,113,0
+2025-09-05,SF Bay Area,Existing general users,1909,61764.757,32233.65,1818,0
+2025-09-05,SF Bay Area,New general users,66,2257.044,1126.27,63,0
+2025-09-05,San Diego,Existing general users,1238,40928.457,20920.05,1178,0
+2025-09-05,San Diego,New general users,37,1225.029,636.5600000000001,35,0
+2025-09-06,Los Angeles / OC,Existing general users,2957,95954.775,49324.9,2806,0
+2025-09-06,Los Angeles / OC,New general users,83,2735.67,1397.03,77,0
+2025-09-06,Rest of CA,Existing general users,3253,106531.849,54453.36,3125,0
+2025-09-06,Rest of CA,New general users,102,3595.565,1782.98,99,0
+2025-09-06,SF Bay Area,Existing general users,1875,61510.816,31093.31,1793,0
+2025-09-06,SF Bay Area,New general users,61,2255.085,1014.3100000000001,58,0
+2025-09-06,San Diego,Existing general users,1230,40447.668,20869.16,1169,0
+2025-09-06,San Diego,New general users,30,1091.055,462.56,29,0
+2025-09-07,Los Angeles / OC,Existing general users,2797,91491.163,46597.38,2672,0
+2025-09-07,Los Angeles / OC,New general users,95,2874.7400000000002,1418.86,89,0
+2025-09-07,Rest of CA,Existing general users,3296,104643.561,52997.91,3142,0
+2025-09-07,Rest of CA,New general users,106,3482.8070000000002,1726.24,100,0
+2025-09-07,SF Bay Area,Existing general users,1818,59559.054,30535.09,1717,0
+2025-09-07,SF Bay Area,New general users,58,2067.965,919.28,56,0
+2025-09-07,San Diego,Existing general users,1183,37659.624,19262.41,1126,0
+2025-09-07,San Diego,New general users,47,1554.149,774.67,44,0
+2025-09-08,Los Angeles / OC,Existing general users,2954,96729.602,49105.86,2822,0
+2025-09-08,Los Angeles / OC,New general users,81,2793.698,1524.34,77,0
+2025-09-08,Rest of CA,Existing general users,3307,107783.894,54674.9,3165,0
+2025-09-08,Rest of CA,New general users,97,3006.406,1548.28,96,0
+2025-09-08,SF Bay Area,Existing general users,1887,61911.03,31379.15,1804,0
+2025-09-08,SF Bay Area,New general users,84,2752.89,1332.13,78,0
+2025-09-08,San Diego,Existing general users,1209,38562.546,20317.82,1148,0
+2025-09-08,San Diego,New general users,38,1321.4850000000001,702.86,36,0
+2025-09-09,Los Angeles / OC,Existing general users,2942,94910.939,48002.26,2805,0
+2025-09-09,Los Angeles / OC,New general users,79,2604.961,1294.03,76,0
+2025-09-09,Rest of CA,Existing general users,3413,110657.026,57140.97,3267,0
+2025-09-09,Rest of CA,New general users,130,4144.138,2100.52,127,0
+2025-09-09,SF Bay Area,Existing general users,1940,62172.941,31634.24,1855,0
+2025-09-09,SF Bay Area,New general users,60,1775.287,951.51,59,0
+2025-09-09,San Diego,Existing general users,1297,43112.269,21964.9,1231,0
+2025-09-09,San Diego,New general users,49,1562.677,673.93,47,0
+2025-09-10,Los Angeles / OC,Existing general users,3076,99376.501,50217.94,2919,0
+2025-09-10,Los Angeles / OC,New general users,99,3359.472,1568.75,91,0
+2025-09-10,Rest of CA,Existing general users,3435,110157.6,55587.57,3284,0
+2025-09-10,Rest of CA,New general users,117,3894.814,2088.1,116,0
+2025-09-10,SF Bay Area,Existing general users,1890,62471.09,32203.86,1804,0
+2025-09-10,SF Bay Area,New general users,76,2375.72,1257.47,72,0
+2025-09-10,San Diego,Existing general users,1248,40508.464,20408.920000000002,1182,0
+2025-09-10,San Diego,New general users,23,760.99,388.40999999999997,23,0
+2025-09-11,Los Angeles / OC,Existing general users,2923,95206.049,48734.99,2782,0
+2025-09-11,Los Angeles / OC,New general users,77,2453.203,1222.18,75,0
+2025-09-11,Rest of CA,Existing general users,3428,113157.66,57300.35,3269,0
+2025-09-11,Rest of CA,New general users,110,3540.267,1861.29,102,0
+2025-09-11,SF Bay Area,Existing general users,1951,64246.866,32742.95,1873,0
+2025-09-11,SF Bay Area,New general users,67,2309.118,1169.37,64,0
+2025-09-11,San Diego,Existing general users,1260,39756.752,20619.96,1198,0
+2025-09-11,San Diego,New general users,44,1306.539,696.49,41,0
+2025-09-12,Los Angeles / OC,Existing general users,2915,93073.583,47484.98,2773,0
+2025-09-12,Los Angeles / OC,New general users,92,2877.022,1476.78,90,0
+2025-09-12,Rest of CA,Existing general users,3451,111344.551,56297.12,3291,0
+2025-09-12,Rest of CA,New general users,117,3800.262,2021.46,111,0
+2025-09-12,SF Bay Area,Existing general users,1965,64040.146,32396.95,1872,0
+2025-09-12,SF Bay Area,New general users,71,2332.799,1210.2,67,0
+2025-09-12,San Diego,Existing general users,1268,41811.783,20848.72,1200,0
+2025-09-12,San Diego,New general users,51,1714.854,831.85,50,0
+2025-09-13,Los Angeles / OC,Existing general users,2987,94158.188,47927.69,2841,0
+2025-09-13,Los Angeles / OC,New general users,85,2848.087,1379.35,81,0
+2025-09-13,Rest of CA,Existing general users,3401,111516.987,56428.3,3278,0
+2025-09-13,Rest of CA,New general users,126,4386.149,2249.11,119,0
+2025-09-13,SF Bay Area,Existing general users,1831,59019.082,30448.69,1764,0
+2025-09-13,SF Bay Area,New general users,63,1784.454,936.78,62,0
+2025-09-13,San Diego,Existing general users,1200,39099.455,19773.39,1139,0
+2025-09-13,San Diego,New general users,37,1225.445,594.79,37,0
+2025-09-14,Los Angeles / OC,Existing general users,2947,97291.45,49362.7,2823,0
+2025-09-14,Los Angeles / OC,New general users,87,2805.749,1440.23,84,0
+2025-09-14,Rest of CA,Existing general users,3218,103102.701,53254.64,3073,0
+2025-09-14,Rest of CA,New general users,111,3589.688,1754.81,102,0
+2025-09-14,SF Bay Area,Existing general users,1834,59699.782,30837.36,1756,0
+2025-09-14,SF Bay Area,New general users,65,1985.757,1055.08,63,0
+2025-09-14,San Diego,Existing general users,1281,40726.732,21044.7,1212,0
+2025-09-14,San Diego,New general users,28,934.529,462.09000000000003,26,0
+2025-09-15,Los Angeles / OC,Existing general users,2897,95806.881,48760.41,2767,0
+2025-09-15,Los Angeles / OC,New general users,112,3770.156,1985.29,108,0
+2025-09-15,Rest of CA,Existing general users,3410,110299.805,55835.71,3252,0
+2025-09-15,Rest of CA,New general users,109,3441.163,1689.77,105,0
+2025-09-15,SF Bay Area,Existing general users,1878,62013.551,31623.06,1795,0
+2025-09-15,SF Bay Area,New general users,72,2262.746,1153.81,67,0
+2025-09-15,San Diego,Existing general users,1275,40400.355,20697.77,1218,0
+2025-09-15,San Diego,New general users,44,1462.466,766.8,43,0
+2025-09-16,Los Angeles / OC,Existing general users,3068,100720.791,51753.22,2921,0
+2025-09-16,Los Angeles / OC,New general users,99,3375.518,1629.32,92,0
+2025-09-16,Rest of CA,Existing general users,3537,114519.338,58582.16,3349,0
+2025-09-16,Rest of CA,New general users,114,3770.199,1857.88,107,0
+2025-09-16,SF Bay Area,Existing general users,1921,62541.664,31885.69,1839,0
+2025-09-16,SF Bay Area,New general users,67,2414.619,1208.04,63,0
+2025-09-16,San Diego,Existing general users,1264,41583.232,21430.58,1192,0
+2025-09-16,San Diego,New general users,39,1230.868,566.92,37,0
+2025-09-17,Los Angeles / OC,Existing general users,3057,97529.313,49335.88,2940,0
+2025-09-17,Los Angeles / OC,New general users,108,3227.49,1598.81,102,0
+2025-09-17,Rest of CA,Existing general users,3558,115106.666,58739.12,3391,0
+2025-09-17,Rest of CA,New general users,124,4086.546,2141.06,118,0
+2025-09-17,SF Bay Area,Existing general users,1988,64498.453,32633.99,1893,0
+2025-09-17,SF Bay Area,New general users,65,2113.77,1077.72,63,0
+2025-09-17,San Diego,Existing general users,1215,40186.004,20707.89,1161,0
+2025-09-17,San Diego,New general users,27,818.604,298.63,27,0
+2025-09-18,Los Angeles / OC,Existing general users,3057,99383.874,50277.95,2919,0
+2025-09-18,Los Angeles / OC,New general users,82,2742.569,1486.24,81,0
+2025-09-18,Rest of CA,Existing general users,3543,113218.266,57231.98,3385,0
+2025-09-18,Rest of CA,New general users,114,3578.97,1713.05,103,0
+2025-09-18,SF Bay Area,Existing general users,1978,64097.518000000004,32869.5,1882,0
+2025-09-18,SF Bay Area,New general users,59,2114.766,1043.69,57,0
+2025-09-18,San Diego,Existing general users,1308,43553.402,21946.21,1233,0
+2025-09-18,San Diego,New general users,35,1187.94,537.7,34,0
+2025-09-19,Los Angeles / OC,Existing general users,3051,99926.822,50918.18,2915,0
+2025-09-19,Los Angeles / OC,New general users,113,3889.647,2155.42,100,0
+2025-09-19,Rest of CA,Existing general users,3534,114577.014,58338.02,3369,0
+2025-09-19,Rest of CA,New general users,117,3465.592,1944.95,112,0
+2025-09-19,SF Bay Area,Existing general users,1994,65291.473,33680.66,1882,0
+2025-09-19,SF Bay Area,New general users,56,1661.255,894.56,53,0
+2025-09-19,San Diego,Existing general users,1289,41364.259,21210.59,1230,0
+2025-09-19,San Diego,New general users,19,589.737,296.44,19,0
+2025-09-20,Los Angeles / OC,Existing general users,3028,99222.775,50616.7,2887,0
+2025-09-20,Los Angeles / OC,New general users,84,2866.723,1259.83,79,0
+2025-09-20,Rest of CA,Existing general users,3381,110156.637,55467.87,3241,0
+2025-09-20,Rest of CA,New general users,106,3537.013,1772.15,101,0
+2025-09-20,SF Bay Area,Existing general users,1887,62610.811,32889.13,1798,0
+2025-09-20,SF Bay Area,New general users,61,2566.452,1296.1299999999999,61,0
+2025-09-20,San Diego,Existing general users,1231,41655.612,20982.15,1169,0
+2025-09-20,San Diego,New general users,37,1241.762,671.76,35,0
+2025-09-21,Los Angeles / OC,Existing general users,2985,98118.63,50209.48,2853,0
+2025-09-21,Los Angeles / OC,New general users,94,3144.7599999999998,1569.06,89,0
+2025-09-21,Rest of CA,Existing general users,3344,108668.826,56042.53,3189,0
+2025-09-21,Rest of CA,New general users,114,3728.405,1933.84,107,0
+2025-09-21,SF Bay Area,Existing general users,1857,60803.798,31054.63,1780,0
+2025-09-21,SF Bay Area,New general users,62,2230.963,1201.01,59,0
+2025-09-21,San Diego,Existing general users,1245,41704.541,21912.48,1190,0
+2025-09-21,San Diego,New general users,22,704.673,364.31,22,0
+2025-09-22,Los Angeles / OC,Existing general users,2926,97144.359,49188.77,2792,0
+2025-09-22,Los Angeles / OC,New general users,99,3607.125,1840.7,98,0
+2025-09-22,Rest of CA,Existing general users,3461,111725.649,56819.79,3299,0
+2025-09-22,Rest of CA,New general users,130,3956.861,2017.97,124,0
+2025-09-22,SF Bay Area,Existing general users,1945,63638.057,32509.78,1853,0
+2025-09-22,SF Bay Area,New general users,51,1739.549,917.62,48,0
+2025-09-22,San Diego,Existing general users,1267,41446.478,21139.85,1200,0
+2025-09-22,San Diego,New general users,36,1173.208,589.96,35,0
+2025-09-23,Los Angeles / OC,Existing general users,3123,101404.071,51510.19,2970,0
+2025-09-23,Los Angeles / OC,New general users,87,3114.001,1518.58,85,0
+2025-09-23,Rest of CA,Existing general users,3500,113960.969,58089.95,3312,0
+2025-09-23,Rest of CA,New general users,116,3759.132,1847.36,110,0
+2025-09-23,SF Bay Area,Existing general users,1868,59748.763,30877.52,1793,0
+2025-09-23,SF Bay Area,New general users,66,2116.305,1010.36,63,0
+2025-09-23,San Diego,Existing general users,1278,41179.356,21368.53,1217,0
+2025-09-23,San Diego,New general users,36,1175.426,648.95,34,0
+2025-09-24,Los Angeles / OC,Existing general users,3184,102699.129,52783.98,3054,0
+2025-09-24,Los Angeles / OC,New general users,104,3250.905,1462.04,97,0
+2025-09-24,Rest of CA,Existing general users,3514,112732.194,57407.49,3359,0
+2025-09-24,Rest of CA,New general users,138,4501.439,2228.38,128,0
+2025-09-24,SF Bay Area,Existing general users,1917,62706.643,32085.35,1824,0
+2025-09-24,SF Bay Area,New general users,65,2137.291,1075.41,63,0
+2025-09-24,San Diego,Existing general users,1169,37776.112,19726.81,1123,0
+2025-09-24,San Diego,New general users,39,1337.3129999999999,625.96,37,0
+2025-09-25,Los Angeles / OC,Existing general users,3016,99439.529,51186.31,2884,0
+2025-09-25,Los Angeles / OC,New general users,102,3239.369,1480.85,99,0
+2025-09-25,Rest of CA,Existing general users,3500,113368.18,57371.22,3319,0
+2025-09-25,Rest of CA,New general users,109,3788.91,2001.0,106,0
+2025-09-25,SF Bay Area,Existing general users,1833,59125.911,30154.34,1756,0
+2025-09-25,SF Bay Area,New general users,72,2396.852,1211.35,69,0
+2025-09-25,San Diego,Existing general users,1334,42893.443,21888.72,1269,0
+2025-09-25,San Diego,New general users,28,882.838,455.9,27,0
+2025-09-26,Los Angeles / OC,Existing general users,3074,98160.919,49837.67,2930,0
+2025-09-26,Los Angeles / OC,New general users,105,3772.4500000000003,1882.51,99,0
+2025-09-26,Rest of CA,Existing general users,3509,114016.557,57894.32,3345,0
+2025-09-26,Rest of CA,New general users,121,3821.524,2080.61,113,0
+2025-09-26,SF Bay Area,Existing general users,1898,60466.236,30753.72,1820,0
+2025-09-26,SF Bay Area,New general users,61,2169.124,1106.28,58,0
+2025-09-26,San Diego,Existing general users,1312,42347.368,21641.79,1244,0
+2025-09-26,San Diego,New general users,35,1158.57,614.04,35,0
+2025-09-27,Los Angeles / OC,Existing general users,2928,95156.691,48140.2,2798,0
+2025-09-27,Los Angeles / OC,New general users,106,3705.129,1785.03,100,0
+2025-09-27,Rest of CA,Existing general users,3523,113966.407,58104.27,3369,0
+2025-09-27,Rest of CA,New general users,126,4213.44,2145.95,118,0
+2025-09-27,SF Bay Area,Existing general users,1934,63007.042,32288.63,1833,0
+2025-09-27,SF Bay Area,New general users,53,1926.4769999999999,966.26,51,0
+2025-09-27,San Diego,Existing general users,1235,39226.121,20258.33,1171,0
+2025-09-27,San Diego,New general users,38,1274.558,532.58,36,0
+2025-09-28,Los Angeles / OC,Existing general users,2872,92090.373,46796.31,2732,0
+2025-09-28,Los Angeles / OC,New general users,93,2965.243,1414.44,91,0
+2025-09-28,Rest of CA,Existing general users,3355,107623.117,55243.07,3212,0
+2025-09-28,Rest of CA,New general users,114,3641.472,1975.24,107,0
+2025-09-28,SF Bay Area,Existing general users,1798,58256.722,29838.59,1719,0
+2025-09-28,SF Bay Area,New general users,66,2209.315,1228.31,63,0
+2025-09-28,San Diego,Existing general users,1228,39558.09,20216.2,1181,0
+2025-09-28,San Diego,New general users,25,824.386,419.21000000000004,25,0
+2025-09-29,Los Angeles / OC,Existing general users,2964,97395.306,49259.63,2822,0
+2025-09-29,Los Angeles / OC,New general users,89,2932.489,1345.8,87,0
+2025-09-29,Rest of CA,Existing general users,3476,112469.139,56517.11,3309,0
+2025-09-29,Rest of CA,New general users,93,3037.078,1652.65,89,0
+2025-09-29,SF Bay Area,Existing general users,1841,59207.233,30492.66,1756,0
+2025-09-29,SF Bay Area,New general users,62,1986.715,1021.96,60,0
+2025-09-29,San Diego,Existing general users,1259,39585.372,20109.14,1190,0
+2025-09-29,San Diego,New general users,42,1287.025,650.07,39,0
+2025-09-30,Los Angeles / OC,Existing general users,3074,100164.531,50402.16,2922,0
+2025-09-30,Los Angeles / OC,New general users,127,3699.748,1889.22,122,0
+2025-09-30,Rest of CA,Existing general users,3604,117758.863,59988.59,3415,0
+2025-09-30,Rest of CA,New general users,112,3479.54,1764.17,109,0
+2025-09-30,SF Bay Area,Existing general users,1927,63022.089,32081.2,1834,0
+2025-09-30,SF Bay Area,New general users,64,2111.126,1105.85,59,0
+2025-09-30,San Diego,Existing general users,1293,42552.932,21788.37,1232,0
+2025-09-30,San Diego,New general users,38,951.855,496.18,34,0
+2025-10-01,Los Angeles / OC,Existing general users,2966,97363.831,50450.16,2850,0
+2025-10-01,Los Angeles / OC,New general users,99,3460.114,1595.92,94,0
+2025-10-01,Rest of CA,Existing general users,3525,112856.919,57586.55,3353,0
+2025-10-01,Rest of CA,New general users,110,3215.45,1732.73,104,0
+2025-10-01,SF Bay Area,Existing general users,1890,61626.945,31426.72,1799,0
+2025-10-01,SF Bay Area,New general users,64,2116.326,1128.42,63,0
+2025-10-01,San Diego,Existing general users,1245,41529.26,21620.17,1195,0
+2025-10-01,San Diego,New general users,28,932.906,492.51,28,0
+2025-10-02,Los Angeles / OC,Existing general users,3035,99529.024,50563.83,2905,0
+2025-10-02,Los Angeles / OC,New general users,103,3594.844,1712.11,97,0
+2025-10-02,Rest of CA,Existing general users,3533,114827.944,59013.63,3356,0
+2025-10-02,Rest of CA,New general users,118,3773.897,1991.91,114,0
+2025-10-02,SF Bay Area,Existing general users,1887,60178.877,31060.46,1803,0
+2025-10-02,SF Bay Area,New general users,62,2279.452,1164.09,61,0
+2025-10-02,San Diego,Existing general users,1301,42852.424,22457.53,1228,0
+2025-10-02,San Diego,New general users,30,770.487,410.95,29,0
+2025-10-03,Los Angeles / OC,Existing general users,2970,96135.445,48738.86,2818,0
+2025-10-03,Los Angeles / OC,New general users,120,3805.563,1856.79,112,0
+2025-10-03,Rest of CA,Existing general users,3642,115934.215,59635.74,3465,0
+2025-10-03,Rest of CA,New general users,115,4022.196,2184.02,110,0
+2025-10-03,SF Bay Area,Existing general users,1943,63041.951,32044.75,1842,0
+2025-10-03,SF Bay Area,New general users,60,2390.056,1305.24,58,0
+2025-10-03,San Diego,Existing general users,1258,41846.005,21510.68,1201,0
+2025-10-03,San Diego,New general users,36,1278.114,613.9300000000001,36,0
+2025-10-04,Los Angeles / OC,Existing general users,2981,96170.463,48629.85,2827,0
+2025-10-04,Los Angeles / OC,New general users,95,3105.201,1472.25,90,0
+2025-10-04,Rest of CA,Existing general users,3481,111241.883,56433.87,3318,0
+2025-10-04,Rest of CA,New general users,107,3336.831,1602.21,102,0
+2025-10-04,SF Bay Area,Existing general users,1920,61802.809,31605.83,1822,0
+2025-10-04,SF Bay Area,New general users,60,1845.834,962.77,57,0
+2025-10-04,San Diego,Existing general users,1295,42593.173,21859.5,1232,0
+2025-10-04,San Diego,New general users,40,1256.48,613.83,39,0
+2025-10-05,Los Angeles / OC,Existing general users,2821,93079.977,46690.07,2693,0
+2025-10-05,Los Angeles / OC,New general users,98,3482.336,1764.34,96,0
+2025-10-05,Rest of CA,Existing general users,3359,107670.529,54888.71,3218,0
+2025-10-05,Rest of CA,New general users,111,3780.716,2067.55,109,0
+2025-10-05,SF Bay Area,Existing general users,1882,61801.415,31562.26,1799,0
+2025-10-05,SF Bay Area,New general users,61,2100.111,1114.65,61,0
+2025-10-05,San Diego,Existing general users,1188,37867.739,19112.95,1132,0
+2025-10-05,San Diego,New general users,43,1227.849,675.58,40,0
+2025-10-06,Los Angeles / OC,Existing general users,3017,97590.675,49910.17,2871,0
+2025-10-06,Los Angeles / OC,New general users,106,3519.713,1903.59,101,0
+2025-10-06,Rest of CA,Existing general users,3495,113314.782,57508.62,3353,0
+2025-10-06,Rest of CA,New general users,119,4046.793,2085.48,114,0
+2025-10-06,SF Bay Area,Existing general users,1934,63206.36,32574.48,1844,0
+2025-10-06,SF Bay Area,New general users,72,2366.396,1253.18,70,0
+2025-10-06,San Diego,Existing general users,1276,41797.162,21231.17,1214,0
+2025-10-06,San Diego,New general users,30,832.32,438.92,30,0
+2025-10-07,Los Angeles / OC,Existing general users,3135,101718.561,51352.64,2975,0
+2025-10-07,Los Angeles / OC,New general users,91,2658.408,1449.2,85,0
+2025-10-07,Rest of CA,Existing general users,3616,116167.948,59215.49,3427,0
+2025-10-07,Rest of CA,New general users,110,3564.2690000000002,1905.42,105,0
+2025-10-07,SF Bay Area,Existing general users,1982,64591.524,33039.31,1886,0
+2025-10-07,SF Bay Area,New general users,58,2125.962,1054.68,56,0
+2025-10-07,San Diego,Existing general users,1294,42323.343,21448.51,1238,0
+2025-10-07,San Diego,New general users,41,1216.704,578.5600000000001,37,0
+2025-10-08,Los Angeles / OC,Existing general users,3121,101234.948,51956.86,2936,0
+2025-10-08,Los Angeles / OC,New general users,80,2779.401,1467.37,78,0
+2025-10-08,Rest of CA,Existing general users,3622,119331.73,60777.01,3429,0
+2025-10-08,Rest of CA,New general users,124,3870.573,1974.55,117,0
+2025-10-08,SF Bay Area,Existing general users,1990,66091.715,33601.55,1905,0
+2025-10-08,SF Bay Area,New general users,50,1674.295,896.61,49,0
+2025-10-08,San Diego,Existing general users,1307,42993.262,21806.52,1246,0
+2025-10-08,San Diego,New general users,35,1167.644,601.54,34,0
+2025-10-09,Los Angeles / OC,Existing general users,3010,96205.396,48975.24,2867,0
+2025-10-09,Los Angeles / OC,New general users,104,3435.698,1780.05,100,0
+2025-10-09,Rest of CA,Existing general users,3658,119626.474,60497.77,3479,0
+2025-10-09,Rest of CA,New general users,119,4011.367,2104.9900000000002,114,0
+2025-10-09,SF Bay Area,Existing general users,1975,64713.685,33590.5,1891,0
+2025-10-09,SF Bay Area,New general users,71,2537.674,1281.71,67,0
+2025-10-09,San Diego,Existing general users,1290,41787.802,21511.39,1235,0
+2025-10-09,San Diego,New general users,44,1272.0349999999999,608.57,43,0
+2025-10-10,Los Angeles / OC,Existing general users,3075,100768.083,50739.65,2912,0
+2025-10-10,Los Angeles / OC,New general users,92,3027.442,1436.31,91,0
+2025-10-10,Rest of CA,Existing general users,3567,117019.775,58876.63,3397,0
+2025-10-10,Rest of CA,New general users,114,3715.031,1924.44,110,0
+2025-10-10,SF Bay Area,Existing general users,1975,64762.094,33385.75,1879,0
+2025-10-10,SF Bay Area,New general users,55,1773.097,884.14,51,0
+2025-10-10,San Diego,Existing general users,1277,42138.914,21420.15,1214,0
+2025-10-10,San Diego,New general users,41,1500.627,846.72,38,0
+2025-10-11,Los Angeles / OC,Existing general users,3031,99544.009,50512.99,2886,0
+2025-10-11,Los Angeles / OC,New general users,102,3392.126,1740.02,98,0
+2025-10-11,Rest of CA,Existing general users,3348,108150.121,55254.03,3200,0
+2025-10-11,Rest of CA,New general users,118,3864.1730000000002,1894.67,113,0
+2025-10-11,SF Bay Area,Existing general users,1966,63013.39,32417.63,1880,0
+2025-10-11,SF Bay Area,New general users,62,2122.766,1100.79,59,0
+2025-10-11,San Diego,Existing general users,1316,42177.392,21372.4,1235,0
+2025-10-11,San Diego,New general users,35,1101.883,559.26,34,0
+2025-10-12,Los Angeles / OC,Existing general users,2865,92035.571,47071.37,2724,0
+2025-10-12,Los Angeles / OC,New general users,102,3656.335,1855.87,97,0
+2025-10-12,Rest of CA,Existing general users,3342,106683.002,54732.63,3187,0
+2025-10-12,Rest of CA,New general users,111,3213.19,1774.04,108,0
+2025-10-12,SF Bay Area,Existing general users,1872,59043.906,30307.86,1781,0
+2025-10-12,SF Bay Area,New general users,65,2121.367,1108.16,62,0
+2025-10-12,San Diego,Existing general users,1195,38203.696,19863.29,1133,0
+2025-10-12,San Diego,New general users,29,1015.786,507.1,29,0
+2025-10-13,Los Angeles / OC,Existing general users,3068,100100.598,50878.56,2932,0
+2025-10-13,Los Angeles / OC,New general users,106,3538.056,1665.27,101,0
+2025-10-13,Rest of CA,Existing general users,3566,114971.821,58342.43,3392,0
+2025-10-13,Rest of CA,New general users,103,2927.918,1501.92,101,0
+2025-10-13,SF Bay Area,Existing general users,1945,63988.406,33099.59,1846,0
+2025-10-13,SF Bay Area,New general users,61,2014.218,1182.68,57,0
+2025-10-13,San Diego,Existing general users,1240,40481.64,21021.03,1188,0
+2025-10-13,San Diego,New general users,41,1134.541,553.41,39,0
+2025-10-14,Los Angeles / OC,Existing general users,3099,100682.054,50979.87,2946,0
+2025-10-14,Los Angeles / OC,New general users,111,3408.604,1832.54,107,0
+2025-10-14,Rest of CA,Existing general users,3538,115678.451,59112.37,3376,0
+2025-10-14,Rest of CA,New general users,123,3674.312,1948.9,119,0
+2025-10-14,SF Bay Area,Existing general users,1971,63714.787,32886.48,1897,0
+2025-10-14,SF Bay Area,New general users,58,1776.404,943.66,56,0
+2025-10-14,San Diego,Existing general users,1257,40719.681,20659.16,1202,0
+2025-10-14,San Diego,New general users,38,1261.503,665.85,37,0
+2025-10-15,Los Angeles / OC,Existing general users,3093,101900.19,51325.42,2951,0
+2025-10-15,Los Angeles / OC,New general users,109,3256.147,1598.03,107,0
+2025-10-15,Rest of CA,Existing general users,3519,114126.056,57760.68,3365,0
+2025-10-15,Rest of CA,New general users,107,3272.953,1745.98,105,0
+2025-10-15,SF Bay Area,Existing general users,1977,64669.69,32996.74,1882,0
+2025-10-15,SF Bay Area,New general users,65,2091.916,1153.34,62,0
+2025-10-15,San Diego,Existing general users,1316,43790.811,22399.54,1252,0
+2025-10-15,San Diego,New general users,38,1305.279,575.83,37,0
+2025-10-16,Los Angeles / OC,Existing general users,3122,100299.916,50512.21,2968,0
+2025-10-16,Los Angeles / OC,New general users,102,3289.372,1703.05,98,0
+2025-10-16,Rest of CA,Existing general users,3608,116898.828,59733.44,3428,0
+2025-10-16,Rest of CA,New general users,116,3780.762,2011.26,106,0
+2025-10-16,SF Bay Area,Existing general users,1880,61771.185,31411.93,1797,0
+2025-10-16,SF Bay Area,New general users,63,1977.712,976.62,61,0
+2025-10-16,San Diego,Existing general users,1273,39742.861,20202.61,1213,0
+2025-10-16,San Diego,New general users,45,1544.915,769.59,41,0
+2025-10-17,Los Angeles / OC,Existing general users,3037,99909.825,50541.25,2884,0
+2025-10-17,Los Angeles / OC,New general users,86,2696.633,1244.44,83,0
+2025-10-17,Rest of CA,Existing general users,3548,113162.877,57376.73,3374,0
+2025-10-17,Rest of CA,New general users,106,3244.179,1733.3,100,0
+2025-10-17,SF Bay Area,Existing general users,1997,65117.639,32881.22,1900,0
+2025-10-17,SF Bay Area,New general users,52,1771.543,994.81,51,0
+2025-10-17,San Diego,Existing general users,1278,40206.343,19962.16,1219,0
+2025-10-17,San Diego,New general users,36,1252.07,664.28,35,0
+2025-10-18,Los Angeles / OC,Existing general users,3118,100560.39,51499.67,2979,0
+2025-10-18,Los Angeles / OC,New general users,89,3494.726,1708.68,81,0
+2025-10-18,Rest of CA,Existing general users,3469,112542.427,57485.2,3303,0
+2025-10-18,Rest of CA,New general users,124,4232.099,2251.72,117,0
+2025-10-18,SF Bay Area,Existing general users,1846,58808.091,30312.89,1762,0
+2025-10-18,SF Bay Area,New general users,50,1485.105,734.77,49,0
+2025-10-18,San Diego,Existing general users,1260,41321.302,21416.29,1192,0
+2025-10-18,San Diego,New general users,50,1745.883,809.39,48,0
+2025-10-19,Los Angeles / OC,Existing general users,2975,97074.228,49410.53,2825,0
+2025-10-19,Los Angeles / OC,New general users,91,2875.249,1532.24,88,0
+2025-10-19,Rest of CA,Existing general users,3294,107611.686,55308.47,3145,0
+2025-10-19,Rest of CA,New general users,109,3533.051,1774.35,104,0
+2025-10-19,SF Bay Area,Existing general users,1893,63249.727,32685.17,1823,0
+2025-10-19,SF Bay Area,New general users,53,1643.716,800.3,52,0
+2025-10-19,San Diego,Existing general users,1235,38057.262,19360.59,1185,0
+2025-10-19,San Diego,New general users,39,1230.37,618.55,36,0
+2025-10-20,Los Angeles / OC,Existing general users,2985,96568.354,49141.65,2846,0
+2025-10-20,Los Angeles / OC,New general users,104,3246.748,1611.96,99,0
+2025-10-20,Rest of CA,Existing general users,3539,114149.794,57818.96,3375,0
+2025-10-20,Rest of CA,New general users,104,3084.4809999999998,1530.6100000000001,98,0
+2025-10-20,SF Bay Area,Existing general users,1942,63604.073,32847.76,1857,0
+2025-10-20,SF Bay Area,New general users,44,1510.559,782.47,40,0
+2025-10-20,San Diego,Existing general users,1279,40704.865,20763.5,1213,0
+2025-10-20,San Diego,New general users,49,1340.038,682.17,45,0
+2025-10-21,Los Angeles / OC,Existing general users,3117,100246.06,50521.87,2947,0
+2025-10-21,Los Angeles / OC,New general users,115,3995.047,2197.75,103,0
+2025-10-21,Rest of CA,Existing general users,3661,117972.234,60269.43,3492,0
+2025-10-21,Rest of CA,New general users,97,2870.446,1529.73,97,0
+2025-10-21,SF Bay Area,Existing general users,1946,63112.941,31932.72,1856,0
+2025-10-21,SF Bay Area,New general users,56,1848.5,986.5799999999999,54,0
+2025-10-21,San Diego,Existing general users,1264,41690.75,21186.88,1201,0
+2025-10-21,San Diego,New general users,33,1068.121,431.54,33,0
+2025-10-22,Los Angeles / OC,Existing general users,3069,100418.693,51081.82,2917,0
+2025-10-22,Los Angeles / OC,New general users,99,3469.233,1818.39,92,0
+2025-10-22,Rest of CA,Existing general users,3727,121115.401,61903.52,3530,0
+2025-10-22,Rest of CA,New general users,125,3807.607,1923.28,116,0
+2025-10-22,SF Bay Area,Existing general users,2002,65505.572,33763.05,1908,0
+2025-10-22,SF Bay Area,New general users,66,2501.734,1228.14,62,0
+2025-10-22,San Diego,Existing general users,1243,40032.852,20646.54,1194,0
+2025-10-22,San Diego,New general users,45,1545.824,723.65,43,0
+2025-10-23,Los Angeles / OC,Existing general users,3166,102396.097,51531.39,3041,0
+2025-10-23,Los Angeles / OC,New general users,102,3170.272,1667.79,101,0
+2025-10-23,Rest of CA,Existing general users,3642,118407.551,59772.36,3463,0
+2025-10-23,Rest of CA,New general users,114,3649.902,1772.2,104,0
+2025-10-23,SF Bay Area,Existing general users,1958,63725.849,32645.24,1869,0
+2025-10-23,SF Bay Area,New general users,62,1877.429,945.04,59,0
+2025-10-23,San Diego,Existing general users,1363,43857.653,22832.84,1289,0
+2025-10-23,San Diego,New general users,49,1403.018,751.88,47,0
+2025-10-24,Los Angeles / OC,Existing general users,3158,102149.172,51673.3,2983,0
+2025-10-24,Los Angeles / OC,New general users,106,3427.127,1802.3799999999999,101,0
+2025-10-24,Rest of CA,Existing general users,3494,111347.885,56484.02,3336,0
+2025-10-24,Rest of CA,New general users,109,3811.774,2013.38,104,0
+2025-10-24,SF Bay Area,Existing general users,1932,62950.346,32349.8,1841,0
+2025-10-24,SF Bay Area,New general users,60,1994.82,1073.11,57,0
+2025-10-24,San Diego,Existing general users,1287,41563.949,21006.83,1227,0
+2025-10-24,San Diego,New general users,41,1422.902,779.18,39,0
+2025-10-25,Los Angeles / OC,Existing general users,3070,101420.086,51208.56,2913,0
+2025-10-25,Los Angeles / OC,New general users,115,3529.5679999999998,1916.23,112,0
+2025-10-25,Rest of CA,Existing general users,3481,112575.856,57780.53,3328,0
+2025-10-25,Rest of CA,New general users,92,3095.573,1563.2,90,0
+2025-10-25,SF Bay Area,Existing general users,1917,62923.553,31841.59,1830,0
+2025-10-25,SF Bay Area,New general users,54,1950.034,1025.13,51,0
+2025-10-25,San Diego,Existing general users,1226,39980.782,20541.44,1165,0
+2025-10-25,San Diego,New general users,39,1400.821,780.3100000000001,39,0
+2025-10-26,Los Angeles / OC,Existing general users,2908,94474.054,47181.06,2764,0
+2025-10-26,Los Angeles / OC,New general users,98,3461.301,1933.27,94,0
+2025-10-26,Rest of CA,Existing general users,3344,110007.918,55570.72,3206,0
+2025-10-26,Rest of CA,New general users,107,3420.621,1650.71,104,0
+2025-10-26,SF Bay Area,Existing general users,1855,58981.258,29996.36,1771,0
+2025-10-26,SF Bay Area,New general users,54,1926.954,1006.47,52,0
+2025-10-26,San Diego,Existing general users,1246,42029.992,21564.28,1188,0
+2025-10-26,San Diego,New general users,34,1062.694,529.75,34,0
+2025-10-27,Los Angeles / OC,Existing general users,3010,97419.061,50165.04,2880,0
+2025-10-27,Los Angeles / OC,New general users,99,3197.655,1654.93,92,0
+2025-10-27,Rest of CA,Existing general users,3531,112035.887,57329.09,3387,0
+2025-10-27,Rest of CA,New general users,115,3996.316,1967.13,106,0
+2025-10-27,SF Bay Area,Existing general users,2003,65790.46,34061.79,1898,0
+2025-10-27,SF Bay Area,New general users,55,1798.305,942.05,52,0
+2025-10-27,San Diego,Existing general users,1247,40039.15,20430.2,1177,0
+2025-10-27,San Diego,New general users,48,1476.127,771.57,46,0
+2025-10-28,Los Angeles / OC,Existing general users,3038,98453.809,50422.56,2906,0
+2025-10-28,Los Angeles / OC,New general users,90,3180.589,1715.86,86,0
+2025-10-28,Rest of CA,Existing general users,3581,117969.183,59679.92,3397,0
+2025-10-28,Rest of CA,New general users,101,2952.292,1540.81,98,0
+2025-10-28,SF Bay Area,Existing general users,1955,64002.178,32436.61,1864,0
+2025-10-28,SF Bay Area,New general users,70,2380.103,1182.2,68,0
+2025-10-28,San Diego,Existing general users,1326,42996.494,22237.9,1258,0
+2025-10-28,San Diego,New general users,36,1212.055,707.36,33,0
+2025-10-29,Los Angeles / OC,Existing general users,3155,103612.709,52781.62,2988,0
+2025-10-29,Los Angeles / OC,New general users,102,3460.935,1795.99,97,0
+2025-10-29,Rest of CA,Existing general users,3693,119688.037,60376.7,3525,0
+2025-10-29,Rest of CA,New general users,104,3191.255,1671.37,96,0
+2025-10-29,SF Bay Area,Existing general users,2006,67257.317,34351.89,1902,0
+2025-10-29,SF Bay Area,New general users,72,2742.273,1388.77,68,0
+2025-10-29,San Diego,Existing general users,1252,40582.709,20278.39,1188,0
+2025-10-29,San Diego,New general users,38,1242.512,594.78,37,0
+2025-10-30,Los Angeles / OC,Existing general users,3076,100884.892,50983.1,2928,0
+2025-10-30,Los Angeles / OC,New general users,98,3024.712,1563.87,94,0
+2025-10-30,Rest of CA,Existing general users,3563,115617.449,59974.85,3395,0
+2025-10-30,Rest of CA,New general users,131,3967.875,2091.01,116,0
+2025-10-30,SF Bay Area,Existing general users,1879,61578.374,31531.64,1793,0
+2025-10-30,SF Bay Area,New general users,58,1887.9850000000001,900.39,56,0
+2025-10-30,San Diego,Existing general users,1276,41683.818,21217.62,1222,0
+2025-10-30,San Diego,New general users,36,1292.172,702.1999999999999,36,0
+2025-10-31,Los Angeles / OC,Existing general users,3067,99779.9,50634.1,2924,0
+2025-10-31,Los Angeles / OC,New general users,106,3803.607,2041.17,104,0
+2025-10-31,Rest of CA,Existing general users,3617,118329.14,59762.27,3448,0
+2025-10-31,Rest of CA,New general users,104,3262.575,1629.95,101,0
+2025-10-31,SF Bay Area,Existing general users,2025,67472.319,34484.95,1944,0
+2025-10-31,SF Bay Area,New general users,68,1953.657,1002.07,65,0
+2025-10-31,San Diego,Existing general users,1280,41391.447,21123.39,1226,0
+2025-10-31,San Diego,New general users,36,1160.434,623.64,35,0
+2025-11-01,Los Angeles / OC,Existing general users,2983,96624.96,49858.2,2889,0
+2025-11-01,Los Angeles / OC,New general users,118,4077.009,2207.48,115,0
+2025-11-01,Rest of CA,Existing general users,3365,106352.878,53678.37,3236,0
+2025-11-01,Rest of CA,New general users,104,3305.157,1614.1200000000001,100,0
+2025-11-01,SF Bay Area,Existing general users,1892,62759.58,32094.07,1801,0
+2025-11-01,SF Bay Area,New general users,67,2080.471,946.92,60,0
+2025-11-01,San Diego,Existing general users,1225,39485.045,20153.59,1176,0
+2025-11-01,San Diego,New general users,37,1234.001,698.75,35,0
+2025-11-02,Los Angeles / OC,Existing general users,2955,94830.811,48405.01,2814,0
+2025-11-02,Los Angeles / OC,New general users,107,3291.167,1729.82,101,0
+2025-11-02,Rest of CA,Existing general users,3331,106332.631,53720.17,3196,0
+2025-11-02,Rest of CA,New general users,93,2799.266,1420.25,90,0
+2025-11-02,SF Bay Area,Existing general users,1873,60222.939,30738.17,1800,0
+2025-11-02,SF Bay Area,New general users,61,2149.35,1106.68,57,0
+2025-11-02,San Diego,Existing general users,1213,39457.083,19988.18,1155,0
+2025-11-02,San Diego,New general users,47,1553.385,873.04,46,0
+2025-11-03,Los Angeles / OC,Existing general users,3053,98025.545,50041.97,2910,0
+2025-11-03,Los Angeles / OC,New general users,91,3219.15,1776.92,85,0
+2025-11-03,Rest of CA,Existing general users,3520,114903.619,59025.81,3355,0
+2025-11-03,Rest of CA,New general users,103,3061.241,1426.99,98,0
+2025-11-03,SF Bay Area,Existing general users,1894,61939.108,31839.86,1804,0
+2025-11-03,SF Bay Area,New general users,67,2157.186,1047.18,61,0
+2025-11-03,San Diego,Existing general users,1275,40886.092,20808.02,1221,0
+2025-11-03,San Diego,New general users,49,1724.3220000000001,983.84,47,0
+2025-11-04,Los Angeles / OC,Existing general users,3079,99865.876,50729.84,2927,0
+2025-11-04,Los Angeles / OC,New general users,113,3590.127,1987.08,109,0
+2025-11-04,Rest of CA,Existing general users,3601,116213.746,58924.99,3416,0
+2025-11-04,Rest of CA,New general users,106,3527.01,1729.81,103,0
+2025-11-04,SF Bay Area,Existing general users,1940,61544.49,31310.52,1847,0
+2025-11-04,SF Bay Area,New general users,61,2161.439,1177.07,57,0
+2025-11-04,San Diego,Existing general users,1243,39921.441,20108.56,1192,0
+2025-11-04,San Diego,New general users,41,1315.96,679.14,38,0
+2025-11-05,Los Angeles / OC,Existing general users,2987,98316.735,49537.34,2872,0
+2025-11-05,Los Angeles / OC,New general users,89,2892.113,1386.49,81,0
+2025-11-05,Rest of CA,Existing general users,3560,115457.292,59368.07,3402,0
+2025-11-05,Rest of CA,New general users,135,4290.556,2173.93,125,0
+2025-11-05,SF Bay Area,Existing general users,1939,63201.519,32117.69,1862,0
+2025-11-05,SF Bay Area,New general users,63,1872.673,922.59,60,0
+2025-11-05,San Diego,Existing general users,1225,39634.278,19988.31,1164,0
+2025-11-05,San Diego,New general users,52,1840.316,937.9,52,0
+2025-11-06,Los Angeles / OC,Existing general users,3198,104480.735,53433.53,3037,0
+2025-11-06,Los Angeles / OC,New general users,102,3307.421,1797.0,99,0
+2025-11-06,Rest of CA,Existing general users,3634,117865.459,59496.03,3453,0
+2025-11-06,Rest of CA,New general users,106,3766.3379999999997,1854.24,102,0
+2025-11-06,SF Bay Area,Existing general users,1931,63210.96,32547.4,1828,0
+2025-11-06,SF Bay Area,New general users,51,1792.769,915.71,48,0
+2025-11-06,San Diego,Existing general users,1240,39141.824,20019.26,1186,0
+2025-11-06,San Diego,New general users,60,2173.913,1119.79,56,0
+2025-11-07,Los Angeles / OC,Existing general users,3031,97665.104,49093.87,2905,0
+2025-11-07,Los Angeles / OC,New general users,113,3813.6730000000002,1985.68,108,0
+2025-11-07,Rest of CA,Existing general users,3518,113497.361,57920.76,3353,0
+2025-11-07,Rest of CA,New general users,125,4224.257,2029.34,119,0
+2025-11-07,SF Bay Area,Existing general users,2022,67837.142,35113.07,1909,0
+2025-11-07,SF Bay Area,New general users,60,1774.1009999999999,855.54,56,0
+2025-11-07,San Diego,Existing general users,1327,43038.62,21993.54,1271,0
+2025-11-07,San Diego,New general users,45,1415.871,682.62,43,0
+2025-11-08,Los Angeles / OC,Existing general users,3073,99192.403,51183.42,2916,0
+2025-11-08,Los Angeles / OC,New general users,116,3939.948,2112.66,111,0
+2025-11-08,Rest of CA,Existing general users,3512,113678.647,57661.72,3352,0
+2025-11-08,Rest of CA,New general users,107,3522.299,1701.96,103,0
+2025-11-08,SF Bay Area,Existing general users,1935,63658.565,32988.79,1840,0
+2025-11-08,SF Bay Area,New general users,53,1769.585,822.92,51,0
+2025-11-08,San Diego,Existing general users,1226,39391.446,20545.8,1177,0
+2025-11-08,San Diego,New general users,46,1271.98,592.06,45,0
+2025-11-09,Los Angeles / OC,Existing general users,2968,96893.939,49786.55,2815,0
+2025-11-09,Los Angeles / OC,New general users,90,2919.41,1557.73,88,0
+2025-11-09,Rest of CA,Existing general users,3342,106997.692,54155.41,3194,0
+2025-11-09,Rest of CA,New general users,98,2916.511,1470.84,94,0
+2025-11-09,SF Bay Area,Existing general users,1834,59927.396,30355.1,1750,0
+2025-11-09,SF Bay Area,New general users,51,1640.122,805.5699999999999,49,0
+2025-11-09,San Diego,Existing general users,1189,38805.795,19537.1,1143,0
+2025-11-09,San Diego,New general users,44,1315.646,732.06,42,0
+2025-11-10,Los Angeles / OC,Existing general users,3053,96700.436,48827.32,2908,0
+2025-11-10,Los Angeles / OC,New general users,116,3872.82,2068.1,111,0
+2025-11-10,Rest of CA,Existing general users,3479,112897.697,56981.87,3309,0
+2025-11-10,Rest of CA,New general users,113,3786.2110000000002,1859.22,106,0
+2025-11-10,SF Bay Area,Existing general users,1949,62134.674,31794.3,1874,0
+2025-11-10,SF Bay Area,New general users,46,1416.469,719.04,46,0
+2025-11-10,San Diego,Existing general users,1218,37478.384,19095.82,1152,0
+2025-11-10,San Diego,New general users,29,918.785,473.31,29,0
+2025-11-11,Los Angeles / OC,Existing general users,3034,100292.186,50614.17,2908,0
+2025-11-11,Los Angeles / OC,New general users,109,3533.533,1793.3799999999999,104,0
+2025-11-11,Rest of CA,Existing general users,3559,115903.418,59222.39,3417,0
+2025-11-11,Rest of CA,New general users,119,3535.34,1696.98,112,0
+2025-11-11,SF Bay Area,Existing general users,1947,64173.402,32851.78,1851,0
+2025-11-11,SF Bay Area,New general users,59,1736.259,840.01,53,0
+2025-11-11,San Diego,Existing general users,1268,40586.98,20950.99,1221,0
+2025-11-11,San Diego,New general users,54,2137.057,1129.66,50,0
+2025-11-12,Los Angeles / OC,Existing general users,3114,99949.606,50787.12,2958,0
+2025-11-12,Los Angeles / OC,New general users,97,3426.541,1713.31,89,0
+2025-11-12,Rest of CA,Existing general users,3595,117555.603,60012.39,3432,0
+2025-11-12,Rest of CA,New general users,126,3934.323,1990.29,119,0
+2025-11-12,SF Bay Area,Existing general users,2050,66785.918,34240.05,1952,0
+2025-11-12,SF Bay Area,New general users,49,1739.221,880.17,48,0
+2025-11-12,San Diego,Existing general users,1316,43223.197,21904.2,1243,0
+2025-11-12,San Diego,New general users,42,1420.1490000000001,701.34,40,0
+2025-11-13,Los Angeles / OC,Existing general users,3059,98631.594,49811.35,2912,0
+2025-11-13,Los Angeles / OC,New general users,107,4011.54,2166.14,97,0
+2025-11-13,Rest of CA,Existing general users,3596,114623.882,57822.54,3408,0
+2025-11-13,Rest of CA,New general users,104,3342.724,1657.69,98,0
+2025-11-13,SF Bay Area,Existing general users,1972,64929.812,33784.72,1879,0
+2025-11-13,SF Bay Area,New general users,66,2087.053,1070.84,63,0
+2025-11-13,San Diego,Existing general users,1265,40709.653,20829.49,1219,0
+2025-11-13,San Diego,New general users,39,1404.983,712.65,38,0
+2025-11-14,Los Angeles / OC,Existing general users,3209,103115.918,52756.24,3043,0
+2025-11-14,Los Angeles / OC,New general users,109,3611.406,1955.06,103,0
+2025-11-14,Rest of CA,Existing general users,3566,117334.995,60243.79,3394,0
+2025-11-14,Rest of CA,New general users,101,2845.153,1395.15,95,0
+2025-11-14,SF Bay Area,Existing general users,2083,68503.775,34446.28,1980,0
+2025-11-14,SF Bay Area,New general users,63,2146.167,1110.0,60,0
+2025-11-14,San Diego,Existing general users,1278,41356.508,20993.41,1216,0
+2025-11-14,San Diego,New general users,47,1520.461,757.68,41,0
+2025-11-15,Los Angeles / OC,Existing general users,3045,99263.205,50309.46,2885,0
+2025-11-15,Los Angeles / OC,New general users,115,4002.263,2071.39,107,0
+2025-11-15,Rest of CA,Existing general users,3608,116217.486,59638.16,3440,0
+2025-11-15,Rest of CA,New general users,115,3501.45,1736.03,108,0
+2025-11-15,SF Bay Area,Existing general users,1931,61557.45,31560.07,1849,0
+2025-11-15,SF Bay Area,New general users,63,2202.929,1124.5,62,0
+2025-11-15,San Diego,Existing general users,1238,40436.6,20568.69,1186,0
+2025-11-15,San Diego,New general users,47,1598.877,791.86,46,0
+2025-11-16,Los Angeles / OC,Existing general users,2993,96872.194,49122.44,2860,0
+2025-11-16,Los Angeles / OC,New general users,90,3102.335,1502.38,88,0
+2025-11-16,Rest of CA,Existing general users,3432,110890.213,57135.27,3266,0
+2025-11-16,Rest of CA,New general users,104,3233.214,1665.36,97,0
+2025-11-16,SF Bay Area,Existing general users,1908,61810.68,31867.29,1827,0
+2025-11-16,SF Bay Area,New general users,59,1541.834,791.98,54,0
+2025-11-16,San Diego,Existing general users,1223,40008.32,20528.55,1176,0
+2025-11-16,San Diego,New general users,38,1263.03,654.25,38,0
+2025-11-17,Los Angeles / OC,Existing Uber drivers,3,91.725,29.0,3,0
+2025-11-17,Los Angeles / OC,Existing general users,3071,99440.596,50778.9,2944,0
+2025-11-17,Los Angeles / OC,New Uber drivers,1,17.364,6.05,1,0
+2025-11-17,Los Angeles / OC,New general users,111,3361.571,1667.62,104,0
+2025-11-17,Rest of CA,Existing general users,3587,115599.139,58845.01,3434,0
+2025-11-17,Rest of CA,New general users,110,3549.3559999999998,1680.7,106,0
+2025-11-17,SF Bay Area,Existing general users,1952,64287.693,33633.6,1856,0
+2025-11-17,SF Bay Area,New general users,68,2021.912,1054.94,66,0
+2025-11-17,San Diego,Existing general users,1251,39636.717,20238.99,1185,0
+2025-11-17,San Diego,New general users,43,1406.898,635.96,41,0
+2025-11-18,Los Angeles / OC,Existing Uber drivers,2,156.163,50.480000000000004,2,0
+2025-11-18,Los Angeles / OC,Existing general users,3019,99008.677,50442.32,2874,0
+2025-11-18,Los Angeles / OC,New general users,101,3255.578,1633.01,97,0
+2025-11-18,Rest of CA,Existing general users,3624,116481.083,59702.76,3441,0
+2025-11-18,Rest of CA,New general users,117,3650.75,1855.01,114,0
+2025-11-18,SF Bay Area,Existing Uber drivers,1,18.343,5.63,1,0
+2025-11-18,SF Bay Area,Existing general users,2056,66711.748,34051.68,1972,0
+2025-11-18,SF Bay Area,New general users,55,1636.098,801.3199999999999,52,0
+2025-11-18,San Diego,Existing general users,1299,42657.615,21917.6,1228,0
+2025-11-18,San Diego,New Uber drivers,1,23.79,12.7,1,0
+2025-11-18,San Diego,New general users,28,838.84,426.58,28,0
+2025-11-19,Los Angeles / OC,Existing Uber drivers,1,9.003,2.94,1,0
+2025-11-19,Los Angeles / OC,Existing general users,3141,102213.359,51713.39,2975,0
+2025-11-19,Los Angeles / OC,New Uber drivers,4,192.005,78.07,3,0
+2025-11-19,Los Angeles / OC,New general users,98,3250.32,1652.47,96,0
+2025-11-19,Rest of CA,Existing general users,3492,111837.04,57326.23,3330,0
+2025-11-19,Rest of CA,New general users,111,3629.913,1875.77,104,0
+2025-11-19,SF Bay Area,Existing Uber drivers,4,90.316,38.16,2,0
+2025-11-19,SF Bay Area,Existing general users,1972,63632.433,31988.6,1870,0
+2025-11-19,SF Bay Area,New general users,62,2074.268,1047.21,62,0
+2025-11-19,San Diego,Existing general users,1333,43194.727,22006.9,1281,0
+2025-11-19,San Diego,New Uber drivers,1,9.242,3.28,1,0
+2025-11-19,San Diego,New general users,39,1266.984,672.21,38,0
+2025-11-20,Los Angeles / OC,Existing Uber drivers,2,102.998,49.5,2,0
+2025-11-20,Los Angeles / OC,Existing general users,3137,101869.621,52035.83,2970,0
+2025-11-20,Los Angeles / OC,New Uber drivers,1,81.281,24.47,1,0
+2025-11-20,Los Angeles / OC,New general users,100,2979.254,1558.28,91,0
+2025-11-20,Rest of CA,Existing general users,3635,116033.362,59065.27,3480,0
+2025-11-20,Rest of CA,New general users,119,3725.752,1898.28,112,0
+2025-11-20,SF Bay Area,Existing Uber drivers,1,22.258,7.67,1,0
+2025-11-20,SF Bay Area,Existing general users,1974,64774.455,32594.45,1895,0
+2025-11-20,SF Bay Area,New general users,55,1701.9279999999999,879.64,52,0
+2025-11-20,San Diego,Existing Uber drivers,1,32.517,11.25,1,0
+2025-11-20,San Diego,Existing general users,1378,44116.687,22309.16,1311,0
+2025-11-20,San Diego,New general users,48,1614.785,799.6899999999999,47,0
+2025-11-21,Los Angeles / OC,Existing Uber drivers,4,113.17,38.67,4,0
+2025-11-21,Los Angeles / OC,Existing general users,3100,100248.726,50768.66,2979,0
+2025-11-21,Los Angeles / OC,New Uber drivers,3,134.822,40.43,3,0
+2025-11-21,Los Angeles / OC,New general users,105,3321.516,1721.05,102,0
+2025-11-21,Rest of CA,Existing general users,3623,116257.917,59488.63,3477,0
+2025-11-21,Rest of CA,New general users,114,3327.065,1662.26,111,0
+2025-11-21,SF Bay Area,Existing Uber drivers,1,24.769,8.7,1,0
+2025-11-21,SF Bay Area,Existing general users,1997,65643.763,33433.89,1917,0
+2025-11-21,SF Bay Area,New Uber drivers,1,13.199,7.14,1,0
+2025-11-21,SF Bay Area,New general users,63,2112.492,1038.16,60,0
+2025-11-21,San Diego,Existing Uber drivers,2,78.243,27.38,2,0
+2025-11-21,San Diego,Existing general users,1319,44027.609,22641.69,1255,0
+2025-11-21,San Diego,New Uber drivers,1,37.76,11.19,1,0
+2025-11-21,San Diego,New general users,54,1667.592,734.42,53,0
+2025-11-22,Los Angeles / OC,Existing Uber drivers,4,154.416,56.67,4,0
+2025-11-22,Los Angeles / OC,Existing general users,3045,97997.094,49603.69,2912,0
+2025-11-22,Los Angeles / OC,New Uber drivers,3,121.464,59.9,3,0
+2025-11-22,Los Angeles / OC,New general users,91,2821.549,1352.86,88,0
+2025-11-22,Rest of CA,Existing general users,3524,112717.787,57243.33,3385,0
+2025-11-22,Rest of CA,New general users,123,4067.827,1750.41,115,0
+2025-11-22,SF Bay Area,Existing Uber drivers,2,58.933,26.35,2,0
+2025-11-22,SF Bay Area,Existing general users,1953,64012.141,32705.57,1861,0
+2025-11-22,SF Bay Area,New Uber drivers,1,26.211,8.91,1,0
+2025-11-22,SF Bay Area,New general users,62,1826.463,929.74,61,0
+2025-11-22,San Diego,Existing Uber drivers,2,68.267,28.21,2,0
+2025-11-22,San Diego,Existing general users,1294,41395.368,21090.83,1243,0
+2025-11-22,San Diego,New general users,41,1289.8609999999999,680.24,39,0
+2025-11-23,Los Angeles / OC,Existing Uber drivers,4,173.05700000000002,56.84,4,0
+2025-11-23,Los Angeles / OC,Existing general users,2980,98591.123,50161.04,2841,0
+2025-11-23,Los Angeles / OC,New Uber drivers,1,26.006,9.13,1,0
+2025-11-23,Los Angeles / OC,New general users,117,3975.045,2033.14,109,0
+2025-11-23,Rest of CA,Existing general users,3416,111102.086,55868.43,3269,0
+2025-11-23,Rest of CA,New general users,115,3882.881,1870.6,107,0
+2025-11-23,SF Bay Area,Existing Uber drivers,3,149.555,45.35,3,0
+2025-11-23,SF Bay Area,Existing general users,1871,62012.021,31831.2,1783,0
+2025-11-23,SF Bay Area,New Uber drivers,1,92.129,27.92,1,0
+2025-11-23,SF Bay Area,New general users,65,2212.501,1167.8799999999999,61,0
+2025-11-23,San Diego,Existing Uber drivers,2,84.493,25.59,2,0
+2025-11-23,San Diego,Existing general users,1286,41613.858,21444.2,1224,0
+2025-11-23,San Diego,New Uber drivers,1,33.704,9.93,1,0
+2025-11-23,San Diego,New general users,39,1247.384,657.39,37,0
+2025-11-24,Los Angeles / OC,Existing Uber drivers,5,151.933,64.97999999999999,5,0
+2025-11-24,Los Angeles / OC,Existing general users,3051,100771.211,51904.9,2921,0
+2025-11-24,Los Angeles / OC,New Uber drivers,3,235.93,99.88999999999999,3,0
+2025-11-24,Los Angeles / OC,New general users,87,2818.683,1445.71,82,0
+2025-11-24,Rest of CA,Existing general users,3573,113913.582,57886.55,3406,0
+2025-11-24,Rest of CA,New general users,107,3745.735,1907.82,103,0
+2025-11-24,SF Bay Area,Existing Uber drivers,1,41.05,14.14,1,0
+2025-11-24,SF Bay Area,Existing general users,1964,64204.437,33280.39,1867,0
+2025-11-24,SF Bay Area,New Uber drivers,1,70.014,37.46,1,0
+2025-11-24,SF Bay Area,New general users,56,1686.707,850.93,52,0
+2025-11-24,San Diego,Existing Uber drivers,4,135.221,52.45,3,0
+2025-11-24,San Diego,Existing general users,1245,40501.241,20844.01,1189,0
+2025-11-24,San Diego,New Uber drivers,1,50.135,14.64,1,0
+2025-11-24,San Diego,New general users,33,949.368,519.62,33,0
+2025-11-25,Los Angeles / OC,Existing Uber drivers,4,158.375,61.0,4,0
+2025-11-25,Los Angeles / OC,Existing general users,3195,104754.521,53262.91,3048,0
+2025-11-25,Los Angeles / OC,New Uber drivers,5,218.81900000000002,78.00999999999999,5,0
+2025-11-25,Los Angeles / OC,New general users,85,2884.402,1465.76,83,0
+2025-11-25,Rest of CA,Existing general users,3664,117102.916,59154.96,3493,0
+2025-11-25,Rest of CA,New general users,108,3403.125,1733.3,104,0
+2025-11-25,SF Bay Area,Existing Uber drivers,2,65.761,25.47,2,0
+2025-11-25,SF Bay Area,Existing general users,2018,64892.036,33417.8,1898,0
+2025-11-25,SF Bay Area,New Uber drivers,1,62.577,18.68,1,0
+2025-11-25,SF Bay Area,New general users,66,2338.239,1217.78,63,0
+2025-11-25,San Diego,Existing Uber drivers,1,9.586,2.9,1,0
+2025-11-25,San Diego,Existing general users,1290,42296.846,21743.61,1232,0
+2025-11-25,San Diego,New Uber drivers,1,47.124,14.28,1,0
+2025-11-25,San Diego,New general users,42,1300.628,588.11,41,0
+2025-11-26,Los Angeles / OC,Existing Uber drivers,4,106.239,31.740000000000002,4,0
+2025-11-26,Los Angeles / OC,Existing general users,2829,91988.328,46929.62,2706,0
+2025-11-26,Los Angeles / OC,New Uber drivers,2,68.024,37.019999999999996,2,0
+2025-11-26,Los Angeles / OC,New general users,90,2841.349,1457.84,89,0
+2025-11-26,Rest of CA,Existing general users,3291,106261.463,54126.77,3147,0
+2025-11-26,Rest of CA,New general users,85,2676.42,1317.56,82,0
+2025-11-26,SF Bay Area,Existing Uber drivers,2,106.151,37.17,2,0
+2025-11-26,SF Bay Area,Existing general users,1764,57716.501,29904.21,1697,0
+2025-11-26,SF Bay Area,New general users,59,1970.268,1080.73,56,0
+2025-11-26,San Diego,Existing Uber drivers,2,60.611000000000004,19.05,1,0
+2025-11-26,San Diego,Existing general users,1151,37732.662,19637.7,1083,0
+2025-11-26,San Diego,New Uber drivers,2,54.322,18.16,2,0
+2025-11-26,San Diego,New general users,44,1223.498,631.0,42,0
+2025-11-27,Los Angeles / OC,Existing Uber drivers,1,28.763,8.56,1,0
+2025-11-27,Los Angeles / OC,Existing general users,2753,90315.946,45727.24,2619,0
+2025-11-27,Los Angeles / OC,New Uber drivers,3,62.989000000000004,28.89,3,0
+2025-11-27,Los Angeles / OC,New general users,96,2961.178,1487.05,91,0
+2025-11-27,Rest of CA,Existing general users,3210,103924.07,52067.67,3071,0
+2025-11-27,Rest of CA,New general users,103,3322.8,1664.88,97,0
+2025-11-27,SF Bay Area,Existing Uber drivers,2,80.22,26.82,2,0
+2025-11-27,SF Bay Area,Existing general users,1682,55652.058,28623.48,1618,0
+2025-11-27,SF Bay Area,New Uber drivers,1,30.385,10.66,1,0
+2025-11-27,SF Bay Area,New general users,40,1203.545,631.8,39,0
+2025-11-27,San Diego,Existing Uber drivers,3,91.624,40.73,2,0
+2025-11-27,San Diego,Existing general users,1090,35386.303,17962.54,1038,0
+2025-11-27,San Diego,New general users,40,1290.4,589.42,40,0
+2025-11-28,Los Angeles / OC,Existing Uber drivers,3,262.041,87.41,3,0
+2025-11-28,Los Angeles / OC,Existing general users,2667,86820.041,43701.44,2574,0
+2025-11-28,Los Angeles / OC,New Uber drivers,2,68.536,20.68,2,0
+2025-11-28,Los Angeles / OC,New general users,103,3311.393,1521.52,100,0
+2025-11-28,Rest of CA,Existing general users,3102,99900.299,51001.08,2981,0
+2025-11-28,Rest of CA,New general users,103,3500.773,1819.3,98,0
+2025-11-28,SF Bay Area,Existing Uber drivers,1,30.977,10.8,1,0
+2025-11-28,SF Bay Area,Existing general users,1667,54560.279,28054.01,1605,0
+2025-11-28,SF Bay Area,New general users,50,1607.05,736.95,48,0
+2025-11-28,San Diego,Existing general users,1090,35596.999,18322.87,1051,0
+2025-11-28,San Diego,New general users,32,960.023,522.77,31,0
+2025-11-29,Los Angeles / OC,Existing Uber drivers,3,57.855999999999995,21.28,3,0
+2025-11-29,Los Angeles / OC,Existing general users,2580,85549.7,42707.19,2479,0
+2025-11-29,Los Angeles / OC,New Uber drivers,1,60.725,32.0,1,0
+2025-11-29,Los Angeles / OC,New general users,76,2219.645,1152.59,75,0
+2025-11-29,Rest of CA,Existing general users,3072,99616.118,51216.24,2944,0
+2025-11-29,Rest of CA,New general users,89,2995.424,1504.34,85,0
+2025-11-29,SF Bay Area,Existing Uber drivers,2,77.569,26.68,2,0
+2025-11-29,SF Bay Area,Existing general users,1685,54156.669,28027.99,1613,0
+2025-11-29,SF Bay Area,New Uber drivers,1,16.88,5.08,1,0
+2025-11-29,SF Bay Area,New general users,43,1366.6109999999999,750.6899999999999,41,0
+2025-11-29,San Diego,Existing Uber drivers,3,67.868,23.03,2,0
+2025-11-29,San Diego,Existing general users,1084,35090.154,18484.89,1039,0
+2025-11-29,San Diego,New general users,40,1367.818,636.95,39,0
+2025-11-30,Los Angeles / OC,Existing Uber drivers,7,215.054,76.86,7,0
+2025-11-30,Los Angeles / OC,Existing general users,2863,92588.781,46920.28,2737,0
+2025-11-30,Los Angeles / OC,New Uber drivers,3,88.846,32.260000000000005,2,0
+2025-11-30,Los Angeles / OC,New general users,94,3299.504,1763.81,90,0
+2025-11-30,Rest of CA,Existing general users,3293,105357.363,53777.36,3141,0
+2025-11-30,Rest of CA,New general users,91,2939.93,1548.26,85,0
+2025-11-30,SF Bay Area,Existing Uber drivers,3,126.029,49.66,3,0
+2025-11-30,SF Bay Area,Existing general users,1796,58665.187,30255.02,1721,0
+2025-11-30,SF Bay Area,New general users,44,1283.794,677.52,43,0
+2025-11-30,San Diego,Existing Uber drivers,2,91.29899999999999,43.580000000000005,2,0
+2025-11-30,San Diego,Existing general users,1250,41810.538,21363.17,1194,0
+2025-11-30,San Diego,New general users,42,1417.585,692.16,41,0
+2025-12-01,Los Angeles / OC,Existing Uber drivers,5,295.567,111.58000000000001,5,0
+2025-12-01,Los Angeles / OC,Existing general users,3009,97277.26699999999,49443.34,2872,0
+2025-12-01,Los Angeles / OC,New Uber drivers,2,90.398,29.450000000000003,2,0
+2025-12-01,Los Angeles / OC,New general users,107,3465.438,1898.23,96,0
+2025-12-01,Rest of CA,Existing general users,3617,117683.967,59646.13,3447,0
+2025-12-01,Rest of CA,New general users,118,3764.342,1974.63,115,0
+2025-12-01,SF Bay Area,Existing general users,1960,63609.805,32133.21,1879,0
+2025-12-01,SF Bay Area,New general users,73,2316.963,1170.34,69,0
+2025-12-01,San Diego,Existing Uber drivers,1,22.799,11.86,1,0
+2025-12-01,San Diego,Existing general users,1301,41458.766,20963.26,1252,0
+2025-12-01,San Diego,New general users,41,1242.683,535.64,38,0
+2025-12-02,Los Angeles / OC,Existing Uber drivers,5,248.641,80.3,4,0
+2025-12-02,Los Angeles / OC,Existing general users,3111,99161.785,50490.28,2963,0
+2025-12-02,Los Angeles / OC,New Uber drivers,1,15.289,4.46,1,0
+2025-12-02,Los Angeles / OC,New general users,111,3431.828,1801.53,105,0
+2025-12-02,Rest of CA,Existing general users,3645,118048.792,59863.99,3460,0
+2025-12-02,Rest of CA,New general users,115,3373.145,1729.34,109,0
+2025-12-02,SF Bay Area,Existing Uber drivers,3,104.441,39.03,2,0
+2025-12-02,SF Bay Area,Existing general users,1959,64140.065,32820.79,1868,0
+2025-12-02,SF Bay Area,New general users,66,2271.86,1198.1200000000001,64,0
+2025-12-02,San Diego,Existing Uber drivers,2,85.366,33.57,1,0
+2025-12-02,San Diego,Existing general users,1290,41381.523,21485.83,1220,0
+2025-12-02,San Diego,New general users,44,1550.785,730.35,43,0
+2025-12-03,Los Angeles / OC,Existing Uber drivers,7,264.155,97.33,5,0
+2025-12-03,Los Angeles / OC,Existing general users,3173,101920.031,52153.74,3015,0
+2025-12-03,Los Angeles / OC,New Uber drivers,2,196.897,103.5,1,0
+2025-12-03,Los Angeles / OC,New general users,92,3365.301,1787.82,85,0
+2025-12-03,Rest of CA,Existing general users,3602,113853.379,57762.42,3434,0
+2025-12-03,Rest of CA,New general users,127,4135.81,2062.26,123,0
+2025-12-03,SF Bay Area,Existing Uber drivers,3,91.34299999999999,48.19,3,0
+2025-12-03,SF Bay Area,Existing general users,1958,63831.709,32830.45,1866,0
+2025-12-03,SF Bay Area,New general users,50,1734.408,881.1,47,0
+2025-12-03,San Diego,Existing Uber drivers,1,34.407,10.19,1,0
+2025-12-03,San Diego,Existing general users,1291,41845.271,21265.47,1222,0
+2025-12-03,San Diego,New general users,51,1837.786,923.33,47,0
+2025-12-04,Los Angeles / OC,Existing Uber drivers,4,174.305,86.78,3,0
+2025-12-04,Los Angeles / OC,Existing general users,3074,100578.526,51333.34,2931,0
+2025-12-04,Los Angeles / OC,New Uber drivers,2,43.783,14.120000000000001,2,0
+2025-12-04,Los Angeles / OC,New general users,102,3255.306,1414.16,98,0
+2025-12-04,Rest of CA,Existing general users,3716,120136.886,60797.37,3556,0
+2025-12-04,Rest of CA,New general users,100,3285.202,1604.62,95,0
+2025-12-04,SF Bay Area,Existing Uber drivers,2,67.568,22.39,2,0
+2025-12-04,SF Bay Area,Existing general users,2001,65697.972,33780.58,1906,0
+2025-12-04,SF Bay Area,New general users,76,2456.889,1338.41,76,0
+2025-12-04,San Diego,Existing Uber drivers,1,22.713,7.59,1,0
+2025-12-04,San Diego,Existing general users,1297,41924.951,21839.91,1234,0
+2025-12-04,San Diego,New general users,36,1192.263,591.64,34,0
+2025-12-05,Los Angeles / OC,Existing Uber drivers,21,661.719,232.13,21,0
+2025-12-05,Los Angeles / OC,Existing general users,3180,102677.466,52780.17,3046,0
+2025-12-05,Los Angeles / OC,New Uber drivers,10,392.54200000000003,130.5,10,0
+2025-12-05,Los Angeles / OC,New general users,106,3792.986,2008.48,101,0
+2025-12-05,Rest of CA,Existing general users,3592,115995.003,59454.15,3414,0
+2025-12-05,Rest of CA,New general users,115,3701.617,1987.45,109,0
+2025-12-05,SF Bay Area,Existing Uber drivers,19,822.59,298.52,19,0
+2025-12-05,SF Bay Area,Existing general users,2021,66402.672,33775.6,1912,0
+2025-12-05,SF Bay Area,New Uber drivers,8,293.783,98.19,8,0
+2025-12-05,SF Bay Area,New general users,75,2425.581,1387.0,69,0
+2025-12-05,San Diego,Existing Uber drivers,11,334.33,127.89,10,0
+2025-12-05,San Diego,Existing general users,1284,42027.515,21228.35,1236,0
+2025-12-05,San Diego,New Uber drivers,4,141.829,56.33,4,0
+2025-12-05,San Diego,New general users,45,1345.907,652.97,45,0
+2025-12-06,Los Angeles / OC,Existing Uber drivers,40,1617.726,581.16,39,0
+2025-12-06,Los Angeles / OC,Existing general users,3009,96534.355,49198.48,2873,0
+2025-12-06,Los Angeles / OC,New Uber drivers,13,527.388,186.95000000000002,12,0
+2025-12-06,Los Angeles / OC,New general users,104,3696.058,1923.31,98,0
+2025-12-06,Rest of CA,Existing general users,3551,115093.532,58085.4,3407,0
+2025-12-06,Rest of CA,New general users,114,3573.945,1853.88,107,0
+2025-12-06,SF Bay Area,Existing Uber drivers,26,817.198,297.96,24,0
+2025-12-06,SF Bay Area,Existing general users,1969,65040.452,33358.66,1871,0
+2025-12-06,SF Bay Area,New Uber drivers,8,257.381,103.75999999999999,8,0
+2025-12-06,SF Bay Area,New general users,58,1966.934,1067.98,56,0
+2025-12-06,San Diego,Existing Uber drivers,10,353.572,129.79,10,0
+2025-12-06,San Diego,Existing general users,1244,39573.07,20038.69,1192,0
+2025-12-06,San Diego,New Uber drivers,6,217.803,78.83000000000001,6,0
+2025-12-06,San Diego,New general users,43,1480.595,710.49,42,0
+2025-12-07,Los Angeles / OC,Existing Uber drivers,32,1237.4,458.28,31,0
+2025-12-07,Los Angeles / OC,Existing general users,2899,94707.959,48317.75,2770,0
+2025-12-07,Los Angeles / OC,New Uber drivers,12,501.699,195.34,12,0
+2025-12-07,Los Angeles / OC,New general users,103,3306.896,1779.07,97,0
+2025-12-07,Rest of CA,Existing general users,3456,110515.922,55935.25,3311,0
+2025-12-07,Rest of CA,New general users,92,3345.753,1801.15,86,0
+2025-12-07,SF Bay Area,Existing Uber drivers,32,1085.183,390.32,31,0
+2025-12-07,SF Bay Area,Existing general users,1947,63347.944,32564.67,1859,0
+2025-12-07,SF Bay Area,New Uber drivers,10,295.67,118.34,9,0
+2025-12-07,SF Bay Area,New general users,59,2003.788,1121.4,58,0
+2025-12-07,San Diego,Existing Uber drivers,15,425.773,148.41,15,0
+2025-12-07,San Diego,Existing general users,1230,40348.694,20832.36,1173,0
+2025-12-07,San Diego,New Uber drivers,7,275.913,103.5,7,1
+2025-12-07,San Diego,New general users,35,1330.476,677.29,35,0
+2025-12-08,Los Angeles / OC,Existing Uber drivers,60,2215.339,817.88,57,0
+2025-12-08,Los Angeles / OC,Existing general users,2994,97974.595,49851.05,2875,0
+2025-12-08,Los Angeles / OC,New Uber drivers,24,997.067,368.27,24,0
+2025-12-08,Los Angeles / OC,New general users,89,2769.756,1303.5,85,0
+2025-12-08,Rest of CA,Existing general users,3584,116221.781,59557.18,3429,0
+2025-12-08,Rest of CA,New general users,99,3013.335,1655.82,95,0
+2025-12-08,SF Bay Area,Existing Uber drivers,41,1709.147,640.15,39,0
+2025-12-08,SF Bay Area,Existing general users,1860,59401.144,30344.42,1780,0
+2025-12-08,SF Bay Area,New Uber drivers,15,527.525,194.76,13,0
+2025-12-08,SF Bay Area,New general users,56,1838.118,841.53,52,0
+2025-12-08,San Diego,Existing Uber drivers,19,681.684,270.83,19,0
+2025-12-08,San Diego,Existing general users,1273,40839.434,21032.33,1226,0
+2025-12-08,San Diego,New Uber drivers,11,260.536,86.7,11,0
+2025-12-08,San Diego,New general users,42,1290.103,618.6899999999999,39,0
+2025-12-09,Los Angeles / OC,Existing Uber drivers,86,3241.846,1254.7,79,0
+2025-12-09,Los Angeles / OC,Existing general users,3165,101249.322,51750.34,3014,0
+2025-12-09,Los Angeles / OC,New Uber drivers,30,976.371,362.72,26,0
+2025-12-09,Los Angeles / OC,New general users,106,3596.821,1779.7,104,0
+2025-12-09,Rest of CA,Existing general users,3642,118358.273,59697.71,3459,0
+2025-12-09,Rest of CA,New general users,111,3258.608,1731.34,103,0
+2025-12-09,SF Bay Area,Existing Uber drivers,58,2251.025,851.69,57,0
+2025-12-09,SF Bay Area,Existing general users,2007,64178.83,32750.89,1936,0
+2025-12-09,SF Bay Area,New Uber drivers,27,1045.548,454.41,24,0
+2025-12-09,SF Bay Area,New general users,72,2101.966,1045.3700000000001,69,0
+2025-12-09,San Diego,Existing Uber drivers,37,1209.836,449.81,33,0
+2025-12-09,San Diego,Existing general users,1307,42861.46,22193.57,1238,0
+2025-12-09,San Diego,New Uber drivers,13,580.312,224.66,12,0
+2025-12-09,San Diego,New general users,45,1701.06,765.97,43,0
+2025-12-10,Los Angeles / OC,Existing Uber drivers,72,2779.608,1058.83,69,0
+2025-12-10,Los Angeles / OC,Existing general users,3165,103792.931,52414.11,3034,0
+2025-12-10,Los Angeles / OC,New Uber drivers,19,675.13,254.94,17,0
+2025-12-10,Los Angeles / OC,New general users,87,2868.693,1502.26,83,0
+2025-12-10,Rest of CA,Existing general users,3492,112502.868,57300.38,3343,0
+2025-12-10,Rest of CA,New general users,102,3401.924,1859.51,98,0
+2025-12-10,SF Bay Area,Existing Uber drivers,70,2849.773,1041.42,66,0
+2025-12-10,SF Bay Area,Existing general users,1943,64244.85,32666.34,1849,0
+2025-12-10,SF Bay Area,New Uber drivers,22,732.896,287.23,19,0
+2025-12-10,SF Bay Area,New general users,70,2281.478,1137.15,67,0
+2025-12-10,San Diego,Existing Uber drivers,35,1284.313,464.9,33,0
+2025-12-10,San Diego,Existing general users,1276,41560.064,21064.2,1231,0
+2025-12-10,San Diego,New Uber drivers,9,338.533,110.46000000000001,9,0
+2025-12-10,San Diego,New general users,39,1316.62,695.26,37,0
+2025-12-11,Los Angeles / OC,Existing Uber drivers,80,2994.284,1134.47,75,0
+2025-12-11,Los Angeles / OC,Existing general users,3146,101167.63,51348.62,2989,0
+2025-12-11,Los Angeles / OC,New Uber drivers,26,993.829,366.67,25,0
+2025-12-11,Los Angeles / OC,New general users,105,3394.429,1727.37,100,0
+2025-12-11,Rest of CA,Existing general users,3686,118632.827,60308.86,3520,0
+2025-12-11,Rest of CA,New general users,108,3202.413,1696.35,105,0
+2025-12-11,SF Bay Area,Existing Uber drivers,52,2006.454,765.44,48,0
+2025-12-11,SF Bay Area,Existing general users,1972,63865.31,32107.45,1876,0
+2025-12-11,SF Bay Area,New Uber drivers,15,555.124,221.26,14,0
+2025-12-11,SF Bay Area,New general users,69,2140.175,1021.28,64,0
+2025-12-11,San Diego,Existing Uber drivers,43,1710.3210000000001,690.65,39,0
+2025-12-11,San Diego,Existing general users,1275,42259.182,22141.36,1215,0
+2025-12-11,San Diego,New Uber drivers,6,267.605,97.31,5,0
+2025-12-11,San Diego,New general users,46,1498.267,807.03,42,0
+2025-12-12,Los Angeles / OC,Existing Uber drivers,93,4038.86,1524.29,85,0
+2025-12-12,Los Angeles / OC,Existing general users,3057,99887.605,50559.27,2920,0
+2025-12-12,Los Angeles / OC,New Uber drivers,29,1118.802,442.77,28,0
+2025-12-12,Los Angeles / OC,New general users,98,3176.247,1542.44,96,0
+2025-12-12,Rest of CA,Existing general users,3635,117033.009,60243.35,3484,0
+2025-12-12,Rest of CA,New general users,103,3344.888,1780.39,102,0
+2025-12-12,SF Bay Area,Existing Uber drivers,68,2938.996,1168.83,60,0
+2025-12-12,SF Bay Area,Existing general users,1939,63334.928,32836.11,1853,0
+2025-12-12,SF Bay Area,New Uber drivers,22,754.875,278.15,22,0
+2025-12-12,SF Bay Area,New general users,59,1916.534,1014.27,55,0
+2025-12-12,San Diego,Existing Uber drivers,40,1428.914,527.9,39,0
+2025-12-12,San Diego,Existing general users,1344,43544.315,22159.49,1289,0
+2025-12-12,San Diego,New Uber drivers,11,552.989,193.98,9,0
+2025-12-12,San Diego,New general users,34,1015.086,525.96,33,0
+2025-12-13,Los Angeles / OC,Existing Uber drivers,83,2867.689,1121.05,78,0
+2025-12-13,Los Angeles / OC,Existing general users,3058,99262.304,50510.3,2941,0
+2025-12-13,Los Angeles / OC,New Uber drivers,26,978.063,359.68,25,0
+2025-12-13,Los Angeles / OC,New general users,71,2088.5969999999998,1069.46,66,0
+2025-12-13,Rest of CA,Existing general users,3509,113941.147,57790.69,3347,0
+2025-12-13,Rest of CA,New general users,90,2924.234,1552.03,87,0
+2025-12-13,SF Bay Area,Existing Uber drivers,63,2155.305,830.9,56,0
+2025-12-13,SF Bay Area,Existing general users,1924,62137.18,32045.35,1831,0
+2025-12-13,SF Bay Area,New Uber drivers,24,967.995,347.46999999999997,24,0
+2025-12-13,SF Bay Area,New general users,69,2048.239,1089.6200000000001,66,0
+2025-12-13,San Diego,Existing Uber drivers,40,1274.3990000000001,469.87,37,0
+2025-12-13,San Diego,Existing general users,1239,40345.473,21034.28,1168,0
+2025-12-13,San Diego,New Uber drivers,14,471.906,164.55,14,0
+2025-12-13,San Diego,New general users,39,1322.647,680.01,38,0
+2025-12-14,Los Angeles / OC,Existing Uber drivers,80,3190.511,1223.53,73,0
+2025-12-14,Los Angeles / OC,Existing general users,3016,96937.29,49036.159999999996,2873,0
+2025-12-14,Los Angeles / OC,New Uber drivers,36,1258.974,445.41,33,0
+2025-12-14,Los Angeles / OC,New general users,106,3728.512,1850.14,98,0
+2025-12-14,Rest of CA,Existing general users,3428,109064.537,55945.31,3272,0
+2025-12-14,Rest of CA,New general users,104,3597.939,1972.78,100,0
+2025-12-14,SF Bay Area,Existing Uber drivers,69,2417.004,925.91,65,0
+2025-12-14,SF Bay Area,Existing general users,1866,60227.715000000004,30950.36,1788,0
+2025-12-14,SF Bay Area,New Uber drivers,21,707.798,245.59,19,0
+2025-12-14,SF Bay Area,New general users,70,2585.503,1259.15,68,0
+2025-12-14,San Diego,Existing Uber drivers,45,1627.797,635.93,41,0
+2025-12-14,San Diego,Existing general users,1198,39099.288,20143.74,1158,0
+2025-12-14,San Diego,New Uber drivers,15,702.587,266.06,15,0
+2025-12-14,San Diego,New general users,30,808.241,416.14,30,0
+2025-12-15,Los Angeles / OC,Existing Uber drivers,91,3590.476,1392.93,83,0
+2025-12-15,Los Angeles / OC,Existing general users,3006,98714.659,50223.97,2878,0
+2025-12-15,Los Angeles / OC,New Uber drivers,30,1181.788,438.82,27,0
+2025-12-15,Los Angeles / OC,New general users,89,3082.927,1616.64,85,0
+2025-12-15,Rest of CA,Existing general users,3512,112022.301,56846.18,3359,0
+2025-12-15,Rest of CA,New general users,99,2878.236,1578.3,93,0
+2025-12-15,SF Bay Area,Existing Uber drivers,72,2553.262,997.6899999999999,62,0
+2025-12-15,SF Bay Area,Existing general users,1886,60469.043,30480.4,1798,0
+2025-12-15,SF Bay Area,New Uber drivers,25,929.462,349.11,24,0
+2025-12-15,SF Bay Area,New general users,55,1779.446,830.95,55,0
+2025-12-15,San Diego,Existing Uber drivers,46,1739.069,677.82,44,0
+2025-12-15,San Diego,Existing general users,1287,41171.191,21362.19,1233,0
+2025-12-15,San Diego,New Uber drivers,14,646.512,236.86,14,0
+2025-12-15,San Diego,New general users,37,1220.499,534.4200000000001,37,0
+2025-12-16,Los Angeles / OC,Existing Uber drivers,93,3644.549,1359.62,84,0
+2025-12-16,Los Angeles / OC,Existing general users,3089,97600.31,49729.76,2936,0
+2025-12-16,Los Angeles / OC,New Uber drivers,31,993.222,408.53,26,0
+2025-12-16,Los Angeles / OC,New general users,96,2872.294,1521.07,90,0
+2025-12-16,Rest of CA,Existing general users,3671,118003.849,60546.95,3501,0
+2025-12-16,Rest of CA,New general users,106,3582.855,1963.44,103,0
+2025-12-16,SF Bay Area,Existing Uber drivers,73,2853.123,1079.74,65,0
+2025-12-16,SF Bay Area,Existing general users,1943,63516.082,32322.8,1847,0
+2025-12-16,SF Bay Area,New Uber drivers,21,855.791,296.2,20,0
+2025-12-16,SF Bay Area,New general users,56,1961.926,1050.53,53,0
+2025-12-16,San Diego,Existing Uber drivers,52,1792.2649999999999,661.82,50,0
+2025-12-16,San Diego,Existing general users,1265,41725.37,21511.39,1204,0
+2025-12-16,San Diego,New Uber drivers,15,638.3629999999999,249.79,15,0
+2025-12-16,San Diego,New general users,43,1248.406,648.89,41,0
+2025-12-17,Los Angeles / OC,Existing Uber drivers,99,3717.957,1506.98,95,0
+2025-12-17,Los Angeles / OC,Existing general users,3126,101706.461,52016.9,2998,0
+2025-12-17,Los Angeles / OC,New Uber drivers,34,1179.332,454.68,32,0
+2025-12-17,Los Angeles / OC,New general users,87,2794.475,1366.57,80,0
+2025-12-17,Rest of CA,Existing general users,3648,116443.127,59563.54,3475,0
+2025-12-17,Rest of CA,New general users,115,3806.0769999999998,2010.49,113,0
+2025-12-17,SF Bay Area,Existing Uber drivers,66,2404.6530000000002,896.4,63,0
+2025-12-17,SF Bay Area,Existing general users,1997,65128.528,33264.18,1887,0
+2025-12-17,SF Bay Area,New Uber drivers,26,844.604,313.85,23,0
+2025-12-17,SF Bay Area,New general users,64,2018.7830000000001,1099.44,62,0
+2025-12-17,San Diego,Existing Uber drivers,43,1426.421,536.83,38,0
+2025-12-17,San Diego,Existing general users,1324,42257.304,21441.55,1273,0
+2025-12-17,San Diego,New Uber drivers,9,328.525,126.54,9,0
+2025-12-17,San Diego,New general users,37,1172.6,695.0,34,0
+2025-12-18,Los Angeles / OC,Existing Uber drivers,92,3578.7019999999998,1364.18,85,0
+2025-12-18,Los Angeles / OC,Existing general users,3169,102474.481,52254.63,3035,0
+2025-12-18,Los Angeles / OC,New Uber drivers,26,854.154,322.15,22,0
+2025-12-18,Los Angeles / OC,New general users,88,3028.829,1437.06,82,0
+2025-12-18,Rest of CA,Existing general users,3648,116241.423,59314.9,3491,0
+2025-12-18,Rest of CA,New general users,112,4019.514,2105.43,109,0
+2025-12-18,SF Bay Area,Existing Uber drivers,65,2459.456,982.53,59,0
+2025-12-18,SF Bay Area,Existing general users,1957,62876.273,32490.6,1867,0
+2025-12-18,SF Bay Area,New Uber drivers,19,628.603,221.98,17,0
+2025-12-18,SF Bay Area,New general users,58,1826.949,907.58,53,0
+2025-12-18,San Diego,Existing Uber drivers,53,1956.129,740.36,51,0
+2025-12-18,San Diego,Existing general users,1239,40381.292,20808.28,1181,0
+2025-12-18,San Diego,New Uber drivers,15,429.94100000000003,167.4,14,0
+2025-12-18,San Diego,New general users,37,1164.824,596.18,37,0
+2025-12-19,Los Angeles / OC,Existing Uber drivers,92,3536.441,1380.08,80,0
+2025-12-19,Los Angeles / OC,Existing general users,3180,102820.619,52120.41,3026,0
+2025-12-19,Los Angeles / OC,New Uber drivers,38,1212.019,457.99,34,0
+2025-12-19,Los Angeles / OC,New general users,85,3136.769,1647.91,84,0
+2025-12-19,Rest of CA,Existing general users,3659,119192.083,60615.95,3500,0
+2025-12-19,Rest of CA,New general users,107,3360.67,1844.11,101,0
+2025-12-19,SF Bay Area,Existing Uber drivers,63,2178.814,846.4300000000001,57,0
+2025-12-19,SF Bay Area,Existing general users,1890,60802.422,31475.69,1805,0
+2025-12-19,SF Bay Area,New Uber drivers,18,778.167,275.21999999999997,17,0
+2025-12-19,SF Bay Area,New general users,68,2377.641,1335.8,65,0
+2025-12-19,San Diego,Existing Uber drivers,53,1833.866,726.21,48,0
+2025-12-19,San Diego,Existing general users,1276,40573.534999999996,20781.98,1221,0
+2025-12-19,San Diego,New Uber drivers,10,314.277,112.48,10,0
+2025-12-19,San Diego,New general users,35,1186.647,579.63,34,0
+2025-12-20,Los Angeles / OC,Existing Uber drivers,23,917.717,460.59999999999997,23,0
+2025-12-20,Los Angeles / OC,Existing general users,1289,41871.013,21137.11,1289,0
+2025-12-20,Los Angeles / OC,New Uber drivers,5,134.395,66.45,5,0
+2025-12-20,Los Angeles / OC,New general users,42,1219.951,574.73,42,0
+2025-12-20,Rest of CA,Existing general users,1562,51360.154,26552.96,1562,0
+2025-12-20,Rest of CA,New general users,49,1528.632,850.6,49,0
+2025-12-20,SF Bay Area,Existing Uber drivers,15,573.293,258.6,15,0
+2025-12-20,SF Bay Area,Existing general users,831,26958.252,13870.17,831,0
+2025-12-20,SF Bay Area,New Uber drivers,5,158.549,62.900000000000006,5,0
+2025-12-20,SF Bay Area,New general users,29,921.797,433.40000000000003,29,0
+2025-12-20,San Diego,Existing Uber drivers,8,243.289,111.34,8,0
+2025-12-20,San Diego,Existing general users,556,17607.601,8980.38,556,0
+2025-12-20,San Diego,New Uber drivers,6,233.982,102.96000000000001,6,0
+2025-12-20,San Diego,New general users,18,556.995,293.58,18,0

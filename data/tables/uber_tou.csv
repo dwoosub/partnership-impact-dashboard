@@ -1,0 +1,724 @@
+driver_type,period,metro,tou,hr,wknd,sessions,kwh,revenue,energy_cost
+Existing,Before,Los Angeles / OC,Daytime,8,0,53,2236.361,993.78,293.226275
+Existing,Before,Los Angeles / OC,Daytime,8,1,27,1099.712,513.66,144.50414
+Existing,Before,Los Angeles / OC,Daytime,9,0,81,2968.21,1453.77,389.782635
+Existing,Before,Los Angeles / OC,Daytime,9,1,35,1593.661,773.27,208.33309500000001
+Existing,Before,Los Angeles / OC,Daytime,10,0,109,4375.113,2343.5,573.607466
+Existing,Before,Los Angeles / OC,Daytime,10,1,26,993.996,514.33,131.689836
+Existing,Before,Los Angeles / OC,Daytime,11,0,89,3669.694,1929.68,479.093364
+Existing,Before,Los Angeles / OC,Daytime,11,1,29,1131.233,591.78,149.223925
+Existing,Before,Los Angeles / OC,Daytime,12,0,110,4642.676,2302.99,606.4047350000001
+Existing,Before,Los Angeles / OC,Daytime,12,1,43,1856.764,966.66,243.611228
+Existing,Before,Los Angeles / OC,Daytime,13,0,106,3987.709,2044.48,519.92605
+Existing,Before,Los Angeles / OC,Daytime,13,1,40,1637.995,772.75,213.319976
+Existing,Before,Los Angeles / OC,Late evening,22,0,39,1396.902,644.16,283.794712
+Existing,Before,Los Angeles / OC,Late evening,22,1,13,381.868,189.01,77.500553
+Existing,Before,Los Angeles / OC,Late evening,23,0,34,1374.163,653.78,274.653098
+Existing,Before,Los Angeles / OC,Late evening,23,1,16,512.602,247.2,103.820596
+Existing,Before,Los Angeles / OC,Overnight,0,0,20,763.763,388.90999999999997,151.001933
+Existing,Before,Los Angeles / OC,Overnight,0,1,1,71.381,34.03,14.561724
+Existing,Before,Los Angeles / OC,Overnight,1,0,18,624.277,304.0,123.231376
+Existing,Before,Los Angeles / OC,Overnight,1,1,11,503.294,270.36,99.228703
+Existing,Before,Los Angeles / OC,Overnight,2,0,27,924.921,481.11,183.340321
+Existing,Before,Los Angeles / OC,Overnight,2,1,10,360.02299999999997,188.52,73.231421
+Existing,Before,Los Angeles / OC,Overnight,3,0,29,1142.924,600.92,231.788027
+Existing,Before,Los Angeles / OC,Overnight,3,1,9,361.766,196.56,73.70789900000001
+Existing,Before,Los Angeles / OC,Overnight,4,0,33,1497.317,571.32,299.685884
+Existing,Before,Los Angeles / OC,Overnight,4,1,13,420.344,192.6,83.95945599999999
+Existing,Before,Los Angeles / OC,Overnight,5,0,41,1481.641,707.19,297.740585
+Existing,Before,Los Angeles / OC,Overnight,5,1,24,1106.317,597.85,224.013745
+Existing,Before,Los Angeles / OC,Overnight,6,0,40,1347.144,704.88,266.78092499999997
+Existing,Before,Los Angeles / OC,Overnight,6,1,16,561.227,267.96999999999997,114.889149
+Existing,Before,Los Angeles / OC,Overnight,7,0,61,2588.196,1351.98,523.203116
+Existing,Before,Los Angeles / OC,Overnight,7,1,29,1071.133,551.88,216.07658
+Existing,Before,Los Angeles / OC,Peak,14,0,87,3469.412,1703.77,452.27276
+Existing,Before,Los Angeles / OC,Peak,14,1,40,1514.037,702.02,197.17381
+Existing,Before,Los Angeles / OC,Peak,15,0,98,3499.719,1733.31,457.618326
+Existing,Before,Los Angeles / OC,Peak,15,1,44,1756.404,838.89,231.698159
+Existing,Before,Los Angeles / OC,Peak,16,0,89,3337.137,1581.97,1033.821622
+Existing,Before,Los Angeles / OC,Peak,16,1,31,1223.586,588.71,308.038167
+Existing,Before,Los Angeles / OC,Peak,17,0,87,3253.605,1610.02,1012.255559
+Existing,Before,Los Angeles / OC,Peak,17,1,27,990.899,523.13,246.382036
+Existing,Before,Los Angeles / OC,Peak,18,0,69,2714.486,1456.06,851.520588
+Existing,Before,Los Angeles / OC,Peak,18,1,30,1168.79,571.6,290.297837
+Existing,Before,Los Angeles / OC,Peak,19,0,58,2547.567,1138.91,788.366054
+Existing,Before,Los Angeles / OC,Peak,19,1,32,1230.97,640.78,306.53132
+Existing,Before,Los Angeles / OC,Peak,20,0,47,1921.8319999999999,1031.64,597.075849
+Existing,Before,Los Angeles / OC,Peak,20,1,23,1139.558,512.09,283.210231
+Existing,Before,Los Angeles / OC,Peak,21,0,45,1963.208,942.78,392.018651
+Existing,Before,Los Angeles / OC,Peak,21,1,15,532.454,300.25,108.384464
+Existing,Before,SF Bay Area,Daytime,8,0,44,1651.897,861.96,397.371176
+Existing,Before,SF Bay Area,Daytime,8,1,20,704.389,334.54,171.795253
+Existing,Before,SF Bay Area,Daytime,9,0,53,2070.12,1105.49,373.648256
+Existing,Before,SF Bay Area,Daytime,9,1,21,783.754,385.66,140.666483
+Existing,Before,SF Bay Area,Daytime,10,0,65,2421.837,1209.54,434.86933799999997
+Existing,Before,SF Bay Area,Daytime,10,1,28,1145.047,519.51,205.598512
+Existing,Before,SF Bay Area,Daytime,11,0,65,2516.217,1309.75,449.311865
+Existing,Before,SF Bay Area,Daytime,11,1,26,954.0269999999999,493.03999999999996,169.088729
+Existing,Before,SF Bay Area,Daytime,12,0,85,3065.034,1299.73,553.794452
+Existing,Before,SF Bay Area,Daytime,12,1,30,1047.368,514.31,187.979769
+Existing,Before,SF Bay Area,Daytime,13,0,66,2292.603,1112.57,409.982897
+Existing,Before,SF Bay Area,Daytime,13,1,27,852.533,381.44,152.836993
+Existing,Before,SF Bay Area,Late evening,22,0,34,1369.949,629.87,332.172364
+Existing,Before,SF Bay Area,Late evening,22,1,7,290.928,161.06,71.549137
+Existing,Before,SF Bay Area,Late evening,23,0,27,1029.894,526.05,249.054188
+Existing,Before,SF Bay Area,Late evening,23,1,9,342.11400000000003,159.04,82.973577
+Existing,Before,SF Bay Area,Overnight,0,0,17,687.452,302.98,165.910269
+Existing,Before,SF Bay Area,Overnight,0,1,10,291.391,156.79,69.910884
+Existing,Before,SF Bay Area,Overnight,1,0,18,648.546,340.01,156.712434
+Existing,Before,SF Bay Area,Overnight,1,1,7,220.72199999999998,103.94999999999999,52.236013
+Existing,Before,SF Bay Area,Overnight,2,0,11,400.707,209.52,96.055126
+Existing,Before,SF Bay Area,Overnight,2,1,16,564.7139999999999,289.90999999999997,135.46522099999999
+Existing,Before,SF Bay Area,Overnight,3,0,29,985.5889999999999,484.77,234.349995
+Existing,Before,SF Bay Area,Overnight,3,1,9,374.886,146.81,89.270174
+Existing,Before,SF Bay Area,Overnight,4,0,17,613.412,341.47,146.471899
+Existing,Before,SF Bay Area,Overnight,4,1,14,672.098,257.05,162.950896
+Existing,Before,SF Bay Area,Overnight,5,0,31,1161.272,581.78,279.243975
+Existing,Before,SF Bay Area,Overnight,5,1,12,422.54,236.58,102.45222600000001
+Existing,Before,SF Bay Area,Overnight,6,0,37,1248.243,569.2,301.037528
+Existing,Before,SF Bay Area,Overnight,6,1,10,410.26,181.5,96.350573
+Existing,Before,SF Bay Area,Overnight,7,0,41,1452.0140000000001,670.89,352.623386
+Existing,Before,SF Bay Area,Overnight,7,1,16,727.0640000000001,409.04,172.48289
+Existing,Before,SF Bay Area,Peak,14,0,75,2646.419,1363.1,638.719486
+Existing,Before,SF Bay Area,Peak,14,1,34,1230.819,561.14,296.28549499999997
+Existing,Before,SF Bay Area,Peak,15,0,59,2371.853,1144.95,571.505278
+Existing,Before,SF Bay Area,Peak,15,1,25,918.598,378.13,221.68085200000002
+Existing,Before,SF Bay Area,Peak,16,0,71,2597.646,1234.56,993.965477
+Existing,Before,SF Bay Area,Peak,16,1,23,945.632,481.90999999999997,359.743616
+Existing,Before,SF Bay Area,Peak,17,0,61,2214.266,958.05,847.945573
+Existing,Before,SF Bay Area,Peak,17,1,13,436.61400000000003,244.60999999999999,170.198511
+Existing,Before,SF Bay Area,Peak,18,0,64,2610.833,1349.02,997.343293
+Existing,Before,SF Bay Area,Peak,18,1,22,975.007,488.34,373.325801
+Existing,Before,SF Bay Area,Peak,19,0,29,1239.571,659.64,475.063453
+Existing,Before,SF Bay Area,Peak,19,1,21,762.097,356.33,290.481472
+Existing,Before,SF Bay Area,Peak,20,0,27,950.021,462.58,362.017057
+Existing,Before,SF Bay Area,Peak,20,1,9,316.983,141.65,122.297178
+Existing,Before,SF Bay Area,Peak,21,0,29,1263.807,686.84,304.932416
+Existing,Before,SF Bay Area,Peak,21,1,14,572.781,286.4,134.96790000000001
+Existing,Before,San Diego,Daytime,8,0,24,1019.833,510.2,279.484099
+Existing,Before,San Diego,Daytime,8,1,10,444.746,251.74,123.538148
+Existing,Before,San Diego,Daytime,9,0,36,1547.838,796.49,429.183533
+Existing,Before,San Diego,Daytime,9,1,10,406.962,214.51,111.77886199999999
+Existing,Before,San Diego,Daytime,10,0,31,1063.854,486.35,227.124129
+Existing,Before,San Diego,Daytime,10,1,13,606.482,266.14,126.769477
+Existing,Before,San Diego,Daytime,11,0,46,1659.045,775.99,350.873663
+Existing,Before,San Diego,Daytime,11,1,13,529.662,225.3,111.797104
+Existing,Before,San Diego,Daytime,12,0,54,1973.035,881.24,418.735492
+Existing,Before,San Diego,Daytime,12,1,13,443.253,242.09,94.887798
+Existing,Before,San Diego,Daytime,13,0,31,1446.005,724.5,304.057891
+Existing,Before,San Diego,Daytime,13,1,11,460.463,252.39000000000001,100.12716900000001
+Existing,Before,San Diego,Late evening,22,0,16,666.565,313.34,185.981189
+Existing,Before,San Diego,Late evening,22,1,3,125.064,67.49,33.780632999999995
+Existing,Before,San Diego,Late evening,23,0,14,556.257,224.06,149.644699
+Existing,Before,San Diego,Late evening,23,1,6,270.133,129.48000000000002,74.659975
+Existing,Before,San Diego,Overnight,0,0,7,233.902,99.27,50.180476999999996
+Existing,Before,San Diego,Overnight,0,1,2,153.441,86.42,33.735216
+Existing,Before,San Diego,Overnight,1,0,5,173.767,102.11999999999999,37.192134
+Existing,Before,San Diego,Overnight,1,1,3,97.333,48.8,21.024435
+Existing,Before,San Diego,Overnight,2,0,13,468.575,203.48999999999998,101.003405
+Existing,Before,San Diego,Overnight,2,1,2,70.901,39.36,14.672434999999998
+Existing,Before,San Diego,Overnight,3,0,10,332.744,142.47,72.438159
+Existing,Before,San Diego,Overnight,3,1,4,132.556,47.8,27.255466
+Existing,Before,San Diego,Overnight,4,0,26,844.691,442.02,179.372275
+Existing,Before,San Diego,Overnight,4,1,6,332.236,179.28,71.915727
+Existing,Before,San Diego,Overnight,5,0,19,584.176,241.06,121.024536
+Existing,Before,San Diego,Overnight,5,1,6,238.129,127.1,51.965002
+Existing,Before,San Diego,Overnight,6,0,18,865.639,369.73,235.857196
+Existing,Before,San Diego,Overnight,6,1,12,360.677,198.4,93.754913
+Existing,Before,San Diego,Overnight,7,0,19,687.38,362.5,185.942946
+Existing,Before,San Diego,Overnight,7,1,11,490.481,224.11,137.133483
+Existing,Before,San Diego,Peak,14,0,43,1342.636,688.49,366.065587
+Existing,Before,San Diego,Peak,14,1,14,489.179,245.94,133.52679
+Existing,Before,San Diego,Peak,15,0,41,1759.083,820.17,475.77029600000003
+Existing,Before,San Diego,Peak,15,1,16,458.748,237.7,124.183524
+Existing,Before,San Diego,Peak,16,0,39,1479.519,744.89,548.750907
+Existing,Before,San Diego,Peak,16,1,19,493.846,261.92,183.347579
+Existing,Before,San Diego,Peak,17,0,44,1616.69,816.67,608.533128
+Existing,Before,San Diego,Peak,17,1,10,314.36899999999997,141.77,113.81570199999999
+Existing,Before,San Diego,Peak,18,0,23,931.191,436.3,344.816689
+Existing,Before,San Diego,Peak,18,1,12,380.788,217.82,142.447853
+Existing,Before,San Diego,Peak,19,0,27,1081.515,520.74,406.58519
+Existing,Before,San Diego,Peak,19,1,13,447.774,214.98,169.001635
+Existing,Before,San Diego,Peak,20,0,25,1005.924,524.98,376.628259
+Existing,Before,San Diego,Peak,20,1,5,134.476,48.06999999999999,51.88154899999999
+Existing,Before,San Diego,Peak,21,0,20,743.0640000000001,377.8,201.432877
+Existing,Before,San Diego,Peak,21,1,4,146.994,63.38,39.079156000000005
+Existing,Since,Los Angeles / OC,Daytime,8,0,42,1594.125,555.39,207.725614
+Existing,Since,Los Angeles / OC,Daytime,8,1,13,514.06,184.85,66.562409
+Existing,Since,Los Angeles / OC,Daytime,9,0,52,1983.391,703.59,258.44681
+Existing,Since,Los Angeles / OC,Daytime,9,1,14,497.89099999999996,173.28,64.407124
+Existing,Since,Los Angeles / OC,Daytime,10,0,44,1593.6779999999999,551.52,209.357325
+Existing,Since,Los Angeles / OC,Daytime,10,1,10,362.322,127.94,47.484346
+Existing,Since,Los Angeles / OC,Daytime,11,0,80,3189.2889999999998,1155.96,417.907976
+Existing,Since,Los Angeles / OC,Daytime,11,1,15,452.327,166.11,59.088043
+Existing,Since,Los Angeles / OC,Daytime,12,0,51,2098.906,762.67,278.91654
+Existing,Since,Los Angeles / OC,Daytime,12,1,23,856.009,329.48,110.495501
+Existing,Since,Los Angeles / OC,Daytime,13,0,62,2663.275,938.01,346.769566
+Existing,Since,Los Angeles / OC,Daytime,13,1,17,616.499,215.69,79.633782
+Existing,Since,Los Angeles / OC,Late evening,22,0,29,1255.504,437.9,250.42876
+Existing,Since,Los Angeles / OC,Late evening,22,1,6,196.535,74.32,39.56297
+Existing,Since,Los Angeles / OC,Late evening,23,0,27,1036.033,363.47,210.004468
+Existing,Since,Los Angeles / OC,Late evening,23,1,8,263.199,87.33,52.203106
+Existing,Since,Los Angeles / OC,Overnight,0,0,26,968.602,296.25,192.898423
+Existing,Since,Los Angeles / OC,Overnight,0,1,10,391.197,117.29,77.235279
+Existing,Since,Los Angeles / OC,Overnight,1,0,25,1039.032,314.72,210.218973
+Existing,Since,Los Angeles / OC,Overnight,1,1,2,67.305,19.86,13.333271
+Existing,Since,Los Angeles / OC,Overnight,2,0,25,1013.761,317.25,202.03897899999998
+Existing,Since,Los Angeles / OC,Overnight,2,1,9,227.81,67.89999999999999,47.153453
+Existing,Since,Los Angeles / OC,Overnight,3,0,42,1556.823,471.19,314.920101
+Existing,Since,Los Angeles / OC,Overnight,3,1,8,355.059,107.31,71.771085
+Existing,Since,Los Angeles / OC,Overnight,4,0,47,1748.263,528.23,350.177143
+Existing,Since,Los Angeles / OC,Overnight,4,1,7,384.31399999999996,115.62,79.222089
+Existing,Since,Los Angeles / OC,Overnight,5,0,32,1257.779,381.25,254.86186099999998
+Existing,Since,Los Angeles / OC,Overnight,5,1,16,849.217,255.25,166.96374699999998
+Existing,Since,Los Angeles / OC,Overnight,6,0,44,1796.415,536.55,365.450128
+Existing,Since,Los Angeles / OC,Overnight,6,1,13,662.542,209.87,135.415492
+Existing,Since,Los Angeles / OC,Overnight,7,0,66,2577.643,803.47,516.398867
+Existing,Since,Los Angeles / OC,Overnight,7,1,16,623.818,206.68,125.098699
+Existing,Since,Los Angeles / OC,Peak,14,0,62,2144.996,1135.41,281.175662
+Existing,Since,Los Angeles / OC,Peak,14,1,20,553.5600000000001,294.24,72.25631100000001
+Existing,Since,Los Angeles / OC,Peak,15,0,66,2228.401,1183.08,293.453384
+Existing,Since,Los Angeles / OC,Peak,15,1,21,799.3,424.38,104.65234600000001
+Existing,Since,Los Angeles / OC,Peak,16,0,37,1301.776,686.81,403.39025
+Existing,Since,Los Angeles / OC,Peak,16,1,12,319.203,173.72,77.956454
+Existing,Since,Los Angeles / OC,Peak,17,0,24,946.963,502.2,296.056081
+Existing,Since,Los Angeles / OC,Peak,17,1,10,440.351,238.69,108.48832999999999
+Existing,Since,Los Angeles / OC,Peak,18,0,22,877.18,462.46,274.622517
+Existing,Since,Los Angeles / OC,Peak,18,1,4,186.566,94.32,47.440786
+Existing,Since,Los Angeles / OC,Peak,19,0,14,540.225,286.37,166.439249
+Existing,Since,Los Angeles / OC,Peak,19,1,5,158.35,83.77,40.053072
+Existing,Since,Los Angeles / OC,Peak,20,0,11,515.617,273.76,157.914086
+Existing,Since,Los Angeles / OC,Peak,20,1,9,454.348,238.8,113.813744
+Existing,Since,Los Angeles / OC,Peak,21,0,23,944.402,499.90000000000003,187.868514
+Existing,Since,Los Angeles / OC,Peak,21,1,9,369.422,195.56,72.445608
+Existing,Since,SF Bay Area,Daytime,8,0,30,1156.199,425.59,277.046586
+Existing,Since,SF Bay Area,Daytime,8,1,4,169.051,58.57,40.258239
+Existing,Since,SF Bay Area,Daytime,9,0,31,1060.1490000000001,370.98,189.888078
+Existing,Since,SF Bay Area,Daytime,9,1,5,176.405,62.16,31.82504
+Existing,Since,SF Bay Area,Daytime,10,0,49,2081.463,752.81,377.02133
+Existing,Since,SF Bay Area,Daytime,10,1,15,645.184,233.84,117.015295
+Existing,Since,SF Bay Area,Daytime,11,0,48,1820.324,647.5600000000001,327.913661
+Existing,Since,SF Bay Area,Daytime,11,1,13,566.423,198.09,100.22015
+Existing,Since,SF Bay Area,Daytime,12,0,52,2106.614,787.47,379.72191
+Existing,Since,SF Bay Area,Daytime,12,1,14,492.897,172.85,88.575686
+Existing,Since,SF Bay Area,Daytime,13,0,52,1923.123,695.1,348.474198
+Existing,Since,SF Bay Area,Daytime,13,1,14,439.575,153.64,77.412311
+Existing,Since,SF Bay Area,Late evening,22,0,19,858.652,289.6,207.292111
+Existing,Since,SF Bay Area,Late evening,22,1,6,241.3,79.18,58.361506
+Existing,Since,SF Bay Area,Late evening,23,0,21,699.038,235.94,166.461545
+Existing,Since,SF Bay Area,Late evening,23,1,11,354.429,117.19,86.56857099999999
+Existing,Since,SF Bay Area,Overnight,0,0,18,750.741,206.98,182.315361
+Existing,Since,SF Bay Area,Overnight,0,1,4,180.74800000000002,54.07,43.389738
+Existing,Since,SF Bay Area,Overnight,1,0,15,703.914,212.47,169.905029
+Existing,Since,SF Bay Area,Overnight,1,1,8,265.78499999999997,79.85,64.07872499999999
+Existing,Since,SF Bay Area,Overnight,2,0,28,1190.886,366.96,286.71373
+Existing,Since,SF Bay Area,Overnight,2,1,6,133.173,40.34,32.402003
+Existing,Since,SF Bay Area,Overnight,3,0,25,910.996,287.77,220.682246
+Existing,Since,SF Bay Area,Overnight,3,1,9,341.183,102.31,82.603443
+Existing,Since,SF Bay Area,Overnight,4,0,32,1168.063,359.32,280.825673
+Existing,Since,SF Bay Area,Overnight,4,1,4,160.08,48.1,38.750237
+Existing,Since,SF Bay Area,Overnight,5,0,21,837.978,251.56,199.95705900000002
+Existing,Since,SF Bay Area,Overnight,5,1,10,299.024,89.75,73.304661
+Existing,Since,SF Bay Area,Overnight,6,0,28,902.564,303.68,218.751077
+Existing,Since,SF Bay Area,Overnight,6,1,9,285.968,94.5,68.314171
+Existing,Since,SF Bay Area,Overnight,7,0,53,1886.411,575.92,459.295569
+Existing,Since,SF Bay Area,Overnight,7,1,17,541.584,172.52,129.826811
+Existing,Since,SF Bay Area,Peak,14,0,53,1945.757,1034.29,473.1961
+Existing,Since,SF Bay Area,Peak,14,1,9,326.951,173.81,79.39862600000001
+Existing,Since,SF Bay Area,Peak,15,0,37,1462.806,773.71,355.102708
+Existing,Since,SF Bay Area,Peak,15,1,14,429.94100000000003,229.28,103.242946
+Existing,Since,SF Bay Area,Peak,16,0,20,722.386,350.17,275.944162
+Existing,Since,SF Bay Area,Peak,16,1,8,269.162,147.68,103.40065
+Existing,Since,SF Bay Area,Peak,17,0,20,675.274,362.59000000000003,253.950385
+Existing,Since,SF Bay Area,Peak,17,1,8,275.106,144.17,103.15608300000001
+Existing,Since,SF Bay Area,Peak,18,0,22,850.486,456.36,323.65842200000003
+Existing,Since,SF Bay Area,Peak,18,1,6,258.211,136.62,98.087136
+Existing,Since,SF Bay Area,Peak,19,0,12,404.79,221.97,155.089676
+Existing,Since,SF Bay Area,Peak,19,1,2,119.416,62.239999999999995,45.269468
+Existing,Since,SF Bay Area,Peak,20,0,18,800.945,419.25,306.19399599999997
+Existing,Since,SF Bay Area,Peak,20,1,6,195.36,103.47,76.56849
+Existing,Since,SF Bay Area,Peak,21,0,12,392.941,208.38,93.948969
+Existing,Since,SF Bay Area,Peak,21,1,4,171.058,90.86,40.725612999999996
+Existing,Since,San Diego,Daytime,8,0,21,886.066,320.71999999999997,238.79240600000003
+Existing,Since,San Diego,Daytime,8,1,8,258.427,117.21,69.107614
+Existing,Since,San Diego,Daytime,9,0,28,1077.186,378.89,293.186989
+Existing,Since,San Diego,Daytime,9,1,5,107.123,37.29,29.91099
+Existing,Since,San Diego,Daytime,10,0,22,898.79,316.03,187.36592000000002
+Existing,Since,San Diego,Daytime,10,1,4,100.313,35.34,21.660407
+Existing,Since,San Diego,Daytime,11,0,37,1298.297,466.38,272.890799
+Existing,Since,San Diego,Daytime,11,1,11,352.577,123.22,74.177909
+Existing,Since,San Diego,Daytime,12,0,33,1198.971,424.3,251.758509
+Existing,Since,San Diego,Daytime,12,1,6,370.432,129.26,78.33436900000001
+Existing,Since,San Diego,Daytime,13,0,29,1150.348,414.64,244.302694
+Existing,Since,San Diego,Daytime,13,1,9,416.933,154.51,88.872582
+Existing,Since,San Diego,Late evening,22,0,13,376.909,120.01,101.713376
+Existing,Since,San Diego,Late evening,22,1,2,133.488,43.8,37.54635
+Existing,Since,San Diego,Late evening,23,0,17,597.266,196.65,164.045682
+Existing,Since,San Diego,Late evening,23,1,2,41.069,13.79,11.436393
+Existing,Since,San Diego,Overnight,0,0,15,532.359,164.88,115.081335
+Existing,Since,San Diego,Overnight,0,1,4,130.039,53.69,27.520809999999997
+Existing,Since,San Diego,Overnight,1,0,4,109.995,38.61,23.574542
+Existing,Since,San Diego,Overnight,1,1,3,91.25,27.28,19.417243
+Existing,Since,San Diego,Overnight,2,0,14,508.404,151.81,106.67930799999999
+Existing,Since,San Diego,Overnight,2,1,7,278.18899999999996,83.07,59.617287
+Existing,Since,San Diego,Overnight,3,0,12,388.949,115.11,82.672648
+Existing,Since,San Diego,Overnight,3,1,4,121.839,36.879999999999995,24.855945
+Existing,Since,San Diego,Overnight,4,0,20,648.309,200.04,137.837671
+Existing,Since,San Diego,Overnight,4,1,7,228.851,68.22999999999999,49.349818
+Existing,Since,San Diego,Overnight,5,0,24,889.66,268.51,187.59939500000002
+Existing,Since,San Diego,Overnight,5,1,4,135.608,40.76,28.730504000000003
+Existing,Since,San Diego,Overnight,6,0,27,898.5790000000001,269.48,244.33457
+Existing,Since,San Diego,Overnight,6,1,3,93.893,27.75,25.722856000000004
+Existing,Since,San Diego,Overnight,7,0,24,856.773,265.13,231.976417
+Existing,Since,San Diego,Overnight,7,1,12,297.542,88.76,82.019689
+Existing,Since,San Diego,Peak,14,0,41,1310.291,693.63,354.255755
+Existing,Since,San Diego,Peak,14,1,8,192.786,102.09,52.676026
+Existing,Since,San Diego,Peak,15,0,32,1099.229,581.52,296.960774
+Existing,Since,San Diego,Peak,15,1,12,443.33,235.79000000000002,121.927121
+Existing,Since,San Diego,Peak,16,0,13,414.89599999999996,219.07999999999998,153.866076
+Existing,Since,San Diego,Peak,16,1,3,45.756,24.08,16.920028
+Existing,Since,San Diego,Peak,17,0,10,304.656,161.68,113.641636
+Existing,Since,San Diego,Peak,17,1,3,113.14,61.050000000000004,42.004911
+Existing,Since,San Diego,Peak,18,0,6,200.484,106.0,75.748351
+Existing,Since,San Diego,Peak,18,1,3,149.03199999999998,78.53,53.555313
+Existing,Since,San Diego,Peak,19,0,7,226.822,118.48,85.428933
+Existing,Since,San Diego,Peak,19,1,3,134.136,69.49000000000001,51.531114
+Existing,Since,San Diego,Peak,20,0,1,27.296,14.39,10.590848
+Existing,Since,San Diego,Peak,20,1,1,115.158,61.72,39.959826
+Existing,Since,San Diego,Peak,21,0,17,590.453,315.26,162.56394600000002
+Existing,Since,San Diego,Peak,21,1,2,56.751,30.17,15.718146
+New,Before,Los Angeles / OC,Daytime,10,1,1,30.474,16.57,3.8701980000000002
+New,Before,Los Angeles / OC,Daytime,11,0,1,31.45,13.64,4.277200000000001
+New,Before,Los Angeles / OC,Overnight,3,0,1,19.661,8.57,4.109149
+New,Before,Los Angeles / OC,Overnight,6,0,1,44.201,24.49,8.972803
+New,Before,Los Angeles / OC,Overnight,7,0,1,53.674,24.13,10.949496
+New,Before,Los Angeles / OC,Peak,20,0,1,22.769,12.93,7.422694
+New,Before,SF Bay Area,Daytime,11,1,1,40.808,20.56,7.304632
+New,Before,SF Bay Area,Overnight,2,0,1,64.424,32.39,15.655032000000002
+New,Before,SF Bay Area,Peak,14,0,1,64.771,31.14,15.54504
+New,Before,SF Bay Area,Peak,15,1,2,65.199,33.67,15.802086
+New,Before,San Diego,Daytime,9,1,1,24.444,13.9,6.673212
+New,Before,San Diego,Peak,19,1,1,15.771,7.15,6.087606
+New,Since,Los Angeles / OC,Daytime,8,0,15,650.645,266.44,87.63874100000001
+New,Since,Los Angeles / OC,Daytime,8,1,6,122.232,42.5,16.258942
+New,Since,Los Angeles / OC,Daytime,9,0,20,761.092,270.53000000000003,100.68336000000001
+New,Since,Los Angeles / OC,Daytime,9,1,2,87.017,30.39,10.590134
+New,Since,Los Angeles / OC,Daytime,10,0,21,710.376,250.16,92.86664300000001
+New,Since,Los Angeles / OC,Daytime,10,1,3,127.856,45.44,16.628183
+New,Since,Los Angeles / OC,Daytime,11,0,24,892.914,328.94,116.90067400000001
+New,Since,Los Angeles / OC,Daytime,11,1,15,646.848,227.65,85.203193
+New,Since,Los Angeles / OC,Daytime,12,0,21,766.434,280.07,101.94333800000001
+New,Since,Los Angeles / OC,Daytime,12,1,8,271.705,93.86,34.776822
+New,Since,Los Angeles / OC,Daytime,13,0,21,863.781,301.86,110.222192
+New,Since,Los Angeles / OC,Daytime,13,1,4,167.582,59.44,22.410774000000004
+New,Since,Los Angeles / OC,Late evening,22,0,15,504.447,169.58,102.93411499999999
+New,Since,Los Angeles / OC,Late evening,22,1,6,270.745,89.89,54.897447
+New,Since,Los Angeles / OC,Late evening,23,0,10,423.549,141.07999999999998,84.73152099999999
+New,Since,Los Angeles / OC,Late evening,23,1,2,45.159,15.11,9.068857000000001
+New,Since,Los Angeles / OC,Overnight,0,0,7,298.247,89.75999999999999,61.662251
+New,Since,Los Angeles / OC,Overnight,0,1,1,31.716,9.77,6.152904
+New,Since,Los Angeles / OC,Overnight,1,0,6,212.226,63.46,42.275396
+New,Since,Los Angeles / OC,Overnight,1,1,7,251.043,76.11999999999999,52.353049
+New,Since,Los Angeles / OC,Overnight,2,0,10,379.639,138.13,76.457756
+New,Since,Los Angeles / OC,Overnight,2,1,3,87.507,38.19,17.019544
+New,Since,Los Angeles / OC,Overnight,3,0,10,396.852,121.58,81.022103
+New,Since,Los Angeles / OC,Overnight,3,1,1,28.777,8.78,5.525184
+New,Since,Los Angeles / OC,Overnight,4,0,16,577.934,195.31,116.11425700000001
+New,Since,Los Angeles / OC,Overnight,4,1,8,344.407,102.45,69.639759
+New,Since,Los Angeles / OC,Overnight,5,0,12,356.211,106.28,71.926377
+New,Since,Los Angeles / OC,Overnight,5,1,5,252.411,76.1,51.69324
+New,Since,Los Angeles / OC,Overnight,6,0,22,826.794,247.84,168.971182
+New,Since,Los Angeles / OC,Overnight,6,1,2,77.055,23.01,15.54872
+New,Since,Los Angeles / OC,Overnight,7,0,20,721.061,221.15,143.706708
+New,Since,Los Angeles / OC,Overnight,7,1,5,196.065,65.15,39.250337
+New,Since,Los Angeles / OC,Peak,14,0,18,706.3149999999999,374.57,92.460644
+New,Since,Los Angeles / OC,Peak,14,1,6,273.14300000000003,143.46,36.037213
+New,Since,Los Angeles / OC,Peak,15,0,23,772.641,414.84999999999997,103.07415800000001
+New,Since,Los Angeles / OC,Peak,15,1,2,90.821,47.49,11.528027
+New,Since,Los Angeles / OC,Peak,16,0,6,239.736,135.24,73.930815
+New,Since,Los Angeles / OC,Peak,16,1,1,52.978,27.46,13.827258
+New,Since,Los Angeles / OC,Peak,17,0,12,329.08500000000004,172.38,101.654082
+New,Since,Los Angeles / OC,Peak,18,0,15,427.487,227.13,131.910718
+New,Since,Los Angeles / OC,Peak,18,1,3,91.062,48.3,23.629807
+New,Since,Los Angeles / OC,Peak,19,0,9,291.648,154.21,91.375686
+New,Since,Los Angeles / OC,Peak,19,1,2,73.632,38.79,18.456896
+New,Since,Los Angeles / OC,Peak,20,0,6,206.889,108.93,63.870388000000005
+New,Since,Los Angeles / OC,Peak,20,1,3,118.14099999999999,62.849999999999994,28.838181
+New,Since,Los Angeles / OC,Peak,21,0,10,356.27099999999996,192.9,71.976114
+New,Since,Los Angeles / OC,Peak,21,1,3,135.982,68.74,27.806918
+New,Since,SF Bay Area,Daytime,8,0,12,443.709,179.56,105.853133
+New,Since,SF Bay Area,Daytime,8,1,7,247.048,89.01,58.237653
+New,Since,SF Bay Area,Daytime,9,0,14,528.952,190.94,96.644355
+New,Since,SF Bay Area,Daytime,9,1,3,110.083,43.230000000000004,20.488489
+New,Since,SF Bay Area,Daytime,10,0,10,314.243,110.09,57.758826
+New,Since,SF Bay Area,Daytime,10,1,3,167.69099999999997,57.67,31.230307999999997
+New,Since,SF Bay Area,Daytime,11,0,14,508.423,178.12,94.178658
+New,Since,SF Bay Area,Daytime,11,1,7,222.89700000000002,86.13000000000001,39.645415
+New,Since,SF Bay Area,Daytime,12,0,15,572.823,214.45,103.178486
+New,Since,SF Bay Area,Daytime,12,1,9,390.606,135.17,67.796723
+New,Since,SF Bay Area,Daytime,13,0,13,442.397,153.54,79.336331
+New,Since,SF Bay Area,Daytime,13,1,3,100.39699999999999,34.79,18.088914000000003
+New,Since,SF Bay Area,Late evening,22,0,8,269.81600000000003,89.3,63.887802
+New,Since,SF Bay Area,Late evening,22,1,1,40.269,13.54,9.906174
+New,Since,SF Bay Area,Late evening,23,0,13,645.102,241.0,157.470008
+New,Since,SF Bay Area,Late evening,23,1,3,77.543,25.79,18.646617
+New,Since,SF Bay Area,Overnight,0,0,9,311.685,95.43,74.37588
+New,Since,SF Bay Area,Overnight,0,1,2,49.426,14.51,11.177955
+New,Since,SF Bay Area,Overnight,1,0,4,162.46800000000002,47.81,38.922569
+New,Since,SF Bay Area,Overnight,1,1,1,33.698,10.26,8.491896
+New,Since,SF Bay Area,Overnight,2,0,10,335.079,104.51,80.685181
+New,Since,SF Bay Area,Overnight,2,1,1,28.716,8.4,6.690828000000001
+New,Since,SF Bay Area,Overnight,3,0,10,391.487,116.28,95.751731
+New,Since,SF Bay Area,Overnight,3,1,2,67.767,19.95,15.315095000000001
+New,Since,SF Bay Area,Overnight,4,0,8,193.921,70.77,46.378037
+New,Since,SF Bay Area,Overnight,4,1,1,96.825,28.88,23.528475
+New,Since,SF Bay Area,Overnight,5,0,12,536.76,161.44,131.240771
+New,Since,SF Bay Area,Overnight,5,1,1,20.007,5.85,4.681638
+New,Since,SF Bay Area,Overnight,6,0,10,411.112,123.47,98.869354
+New,Since,SF Bay Area,Overnight,6,1,4,123.67999999999999,46.129999999999995,28.884793
+New,Since,SF Bay Area,Overnight,7,0,16,519.942,167.56,123.566799
+New,Since,SF Bay Area,Overnight,7,1,8,326.455,98.89,78.645965
+New,Since,SF Bay Area,Peak,14,0,12,439.435,228.93,106.175911
+New,Since,SF Bay Area,Peak,14,1,4,112.189,58.53,26.371163
+New,Since,SF Bay Area,Peak,15,0,17,539.396,285.51,129.846859
+New,Since,SF Bay Area,Peak,15,1,8,207.731,113.92,49.580539
+New,Since,SF Bay Area,Peak,16,0,6,266.052,141.07999999999998,101.461938
+New,Since,SF Bay Area,Peak,16,1,1,20.703,11.1,7.6601099999999995
+New,Since,SF Bay Area,Peak,17,0,5,160.54,84.98,61.073885000000004
+New,Since,SF Bay Area,Peak,18,0,5,226.73499999999999,122.71000000000001,86.811389
+New,Since,SF Bay Area,Peak,18,1,4,160.458,84.81,61.508072000000006
+New,Since,SF Bay Area,Peak,19,0,3,69.42,34.31,25.862814999999998
+New,Since,SF Bay Area,Peak,20,0,3,113.316,60.260000000000005,45.03716
+New,Since,SF Bay Area,Peak,21,0,6,203.64600000000002,107.24,49.607823999999994
+New,Since,SF Bay Area,Peak,21,1,2,61.964999999999996,33.24,14.777684999999998
+New,Since,San Diego,Daytime,8,0,5,231.772,81.0,63.688579000000004
+New,Since,San Diego,Daytime,8,1,3,123.42699999999999,42.550000000000004,34.135267
+New,Since,San Diego,Daytime,9,0,6,203.791,71.88,52.751503
+New,Since,San Diego,Daytime,9,1,2,101.458,36.25,26.409243000000004
+New,Since,San Diego,Daytime,10,0,8,328.717,115.0,68.975527
+New,Since,San Diego,Daytime,10,1,9,308.341,115.5,64.351641
+New,Since,San Diego,Daytime,11,0,14,476.58799999999997,165.95,102.913899
+New,Since,San Diego,Daytime,11,1,5,131.979,54.79,27.268085000000003
+New,Since,San Diego,Daytime,12,0,15,618.013,219.89,132.593228
+New,Since,San Diego,Daytime,12,1,2,60.563,21.3,13.30623
+New,Since,San Diego,Daytime,13,0,8,288.949,100.36,61.687546000000005
+New,Since,San Diego,Daytime,13,1,2,96.405,33.52,21.046168
+New,Since,San Diego,Late evening,22,0,6,214.981,71.56,58.014572
+New,Since,San Diego,Late evening,23,0,4,178.642,65.87,49.947471
+New,Since,San Diego,Late evening,23,1,1,52.816,17.2,14.946928
+New,Since,San Diego,Overnight,0,0,2,50.041,14.93,10.828258
+New,Since,San Diego,Overnight,0,1,1,33.704,9.93,6.673392000000001
+New,Since,San Diego,Overnight,1,0,2,77.012,22.68,16.152664
+New,Since,San Diego,Overnight,1,1,1,27.933,8.44,5.502801
+New,Since,San Diego,Overnight,2,0,1,59.27,17.29,13.276480000000001
+New,Since,San Diego,Overnight,2,1,1,31.009,9.17,6.6049169999999995
+New,Since,San Diego,Overnight,3,0,5,172.403,52.11,35.782705
+New,Since,San Diego,Overnight,3,1,2,61.051,18.39,12.681981
+New,Since,San Diego,Overnight,4,0,3,296.29499999999996,88.03999999999999,66.156342
+New,Since,San Diego,Overnight,4,1,1,18.666,5.72,4.087854
+New,Since,San Diego,Overnight,5,0,10,408.80899999999997,139.12,87.502579
+New,Since,San Diego,Overnight,5,1,1,56.703,17.0,12.701472
+New,Since,San Diego,Overnight,6,0,7,170.599,51.94,45.736849
+New,Since,San Diego,Overnight,6,1,2,52.758,15.88,14.703607000000002
+New,Since,San Diego,Overnight,7,0,8,199.125,59.42,53.64917
+New,Since,San Diego,Overnight,7,1,3,238.912,72.4,66.999405
+New,Since,San Diego,Peak,14,0,9,325.508,168.03,85.437462
+New,Since,San Diego,Peak,15,0,9,359.009,191.29,100.225723
+New,Since,San Diego,Peak,15,1,3,127.365,67.0,35.127568000000004
+New,Since,San Diego,Peak,16,0,2,80.13900000000001,42.489999999999995,29.165985999999997
+New,Since,San Diego,Peak,16,1,1,53.063,27.76,19.580247
+New,Since,San Diego,Peak,17,0,1,40.133,21.68,15.009742000000001
+New,Since,San Diego,Peak,18,0,2,43.777,23.6,15.850864999999999
+New,Since,San Diego,Peak,18,1,1,15.466,8.26,5.908012
+New,Since,San Diego,Peak,19,0,2,44.75,23.24,17.374578
+New,Since,San Diego,Peak,19,1,1,85.989,45.48,33.53571
+New,Since,San Diego,Peak,20,0,3,111.802,64.72,40.18352
+New,Since,San Diego,Peak,21,0,1,33.108,17.05,9.402671999999999
+Regular,Before,Los Angeles / OC,Daytime,8,0,1919,63005.548,32391.329999999998,8253.312914
+Regular,Before,Los Angeles / OC,Daytime,8,1,841,26087.729,13718.61,3403.5056360000003
+Regular,Before,Los Angeles / OC,Daytime,9,0,2404,79118.264,40459.51,10340.261947
+Regular,Before,Los Angeles / OC,Daytime,9,1,1103,35242.317,17975.15,4603.141129000001
+Regular,Before,Los Angeles / OC,Daytime,10,0,2935,94948.078,47810.68,12420.881518
+Regular,Before,Los Angeles / OC,Daytime,10,1,1416,46615.195,24175.91,6098.579782
+Regular,Before,Los Angeles / OC,Daytime,11,0,3664,118122.912,59665.02,15432.892716
+Regular,Before,Los Angeles / OC,Daytime,11,1,1697,53602.48,26770.03,7001.641588
+Regular,Before,Los Angeles / OC,Daytime,12,0,3999,129416.908,65015.65,16910.375653
+Regular,Before,Los Angeles / OC,Daytime,12,1,1915,60784.73,31165.91,7942.141891
+Regular,Before,Los Angeles / OC,Daytime,13,0,4539,146129.75,74507.69,19098.530844
+Regular,Before,Los Angeles / OC,Daytime,13,1,2193,73293.179,37215.91,9584.967621
+Regular,Before,Los Angeles / OC,Late evening,22,0,2039,65193.987,33300.8,13126.620599
+Regular,Before,Los Angeles / OC,Late evening,22,1,860,28147.829,14347.63,5652.766325
+Regular,Before,Los Angeles / OC,Late evening,23,0,1674,53688.419,27941.49,10795.141088
+Regular,Before,Los Angeles / OC,Late evening,23,1,670,21806.584,11322.15,4379.817497
+Regular,Before,Los Angeles / OC,Overnight,0,0,684,21723.83,11120.8,4382.265274
+Regular,Before,Los Angeles / OC,Overnight,0,1,348,11194.442000000001,5570.75,2254.339799
+Regular,Before,Los Angeles / OC,Overnight,1,0,700,22411.155,11737.86,4508.310585
+Regular,Before,Los Angeles / OC,Overnight,1,1,338,10715.366,5373.49,2162.703563
+Regular,Before,Los Angeles / OC,Overnight,2,0,671,21870.745,10879.32,4401.881216
+Regular,Before,Los Angeles / OC,Overnight,2,1,303,9931.565,5238.67,1995.403901
+Regular,Before,Los Angeles / OC,Overnight,3,0,802,26814.004,13271.11,5397.055162
+Regular,Before,Los Angeles / OC,Overnight,3,1,366,12448.225,6450.53,2493.347762
+Regular,Before,Los Angeles / OC,Overnight,4,0,851,27546.104,13899.43,5546.921552
+Regular,Before,Los Angeles / OC,Overnight,4,1,444,13522.244,7057.85,2711.155629
+Regular,Before,Los Angeles / OC,Overnight,5,0,990,31368.696,15942.54,6296.356645
+Regular,Before,Los Angeles / OC,Overnight,5,1,445,15016.684,7793.87,3031.862892
+Regular,Before,Los Angeles / OC,Overnight,6,0,1283,42674.988,21687.62,8577.777955
+Regular,Before,Los Angeles / OC,Overnight,6,1,584,19996.869,10343.68,4024.526215
+Regular,Before,Los Angeles / OC,Overnight,7,0,1575,50194.589,25784.87,10097.207385
+Regular,Before,Los Angeles / OC,Overnight,7,1,733,23249.312,11422.67,4675.111562
+Regular,Before,Los Angeles / OC,Peak,14,0,4825,153988.612,78216.63,20108.553625
+Regular,Before,Los Angeles / OC,Peak,14,1,2439,80160.171,41261.79,10482.181116
+Regular,Before,Los Angeles / OC,Peak,15,0,4816,156497.618,79843.56,20426.000353
+Regular,Before,Los Angeles / OC,Peak,15,1,2455,79010.219,39703.71,10329.118062
+Regular,Before,Los Angeles / OC,Peak,16,0,5151,168730.216,85507.6,52598.146375
+Regular,Before,Los Angeles / OC,Peak,16,1,2049,64355.355,33119.16,16071.340846000001
+Regular,Before,Los Angeles / OC,Peak,17,0,4768,154437.353,78192.05,48159.807864
+Regular,Before,Los Angeles / OC,Peak,17,1,1955,62691.29,32037.44,15647.377957
+Regular,Before,Los Angeles / OC,Peak,18,0,4340,140786.398,71708.13,43822.089895
+Regular,Before,Los Angeles / OC,Peak,18,1,1658,52026.234,26476.16,13002.792571
+Regular,Before,Los Angeles / OC,Peak,19,0,3720,120328.86,61342.36,37470.119146
+Regular,Before,Los Angeles / OC,Peak,19,1,1512,47630.81,23750.77,11869.91566
+Regular,Before,Los Angeles / OC,Peak,20,0,3057,99158.684,51007.32,30905.667487
+Regular,Before,Los Angeles / OC,Peak,20,1,1329,43629.513,22635.25,10861.068679
+Regular,Before,Los Angeles / OC,Peak,21,0,2576,84346.132,42940.24,16947.339975
+Regular,Before,Los Angeles / OC,Peak,21,1,1017,32897.46,16804.32,6619.230693
+Regular,Before,SF Bay Area,Daytime,8,0,1245,41305.549,21506.16,9918.770391
+Regular,Before,SF Bay Area,Daytime,8,1,576,18634.115,9462.4,4472.596738
+Regular,Before,SF Bay Area,Daytime,9,0,1467,47573.704,24678.9,8586.9948
+Regular,Before,SF Bay Area,Daytime,9,1,762,24803.217,12835.0,4471.884456
+Regular,Before,SF Bay Area,Daytime,10,0,1911,62618.415,32526.54,11283.935882
+Regular,Before,SF Bay Area,Daytime,10,1,893,29180.816,14882.24,5260.417268
+Regular,Before,SF Bay Area,Daytime,11,0,2222,72264.047,36856.02,13024.483876
+Regular,Before,SF Bay Area,Daytime,11,1,1043,33837.727,17096.31,6099.944095
+Regular,Before,SF Bay Area,Daytime,12,0,2580,83221.165,42928.37,14968.263531999999
+Regular,Before,SF Bay Area,Daytime,12,1,1214,39003.63,19924.41,7031.5495439999995
+Regular,Before,SF Bay Area,Daytime,13,0,2881,94152.515,48004.55,16954.95907
+Regular,Before,SF Bay Area,Daytime,13,1,1396,44614.688,23072.05,8028.156551
+Regular,Before,SF Bay Area,Late evening,22,0,1276,41627.574,21221.11,10006.808141
+Regular,Before,SF Bay Area,Late evening,22,1,498,15680.918,7963.62,3765.357591
+Regular,Before,SF Bay Area,Late evening,23,0,998,32946.471,16743.25,7907.896426
+Regular,Before,SF Bay Area,Late evening,23,1,405,13273.172,6895.77,3189.841647
+Regular,Before,SF Bay Area,Overnight,0,0,454,15083.06,7560.66,3632.635511
+Regular,Before,SF Bay Area,Overnight,0,1,195,6082.18,3194.63,1460.499826
+Regular,Before,SF Bay Area,Overnight,1,0,440,13757.41,7185.43,3296.223958
+Regular,Before,SF Bay Area,Overnight,1,1,190,6265.142,3145.75,1499.366231
+Regular,Before,SF Bay Area,Overnight,2,0,438,14820.232,7471.2,3554.454783
+Regular,Before,SF Bay Area,Overnight,2,1,193,6188.108,2991.34,1484.914993
+Regular,Before,SF Bay Area,Overnight,3,0,495,16103.001,8126.37,3872.412134
+Regular,Before,SF Bay Area,Overnight,3,1,238,7436.016,3836.62,1783.957006
+Regular,Before,SF Bay Area,Overnight,4,0,567,18568.378,9306.92,4467.6729159999995
+Regular,Before,SF Bay Area,Overnight,4,1,274,8850.468,4634.42,2127.649999
+Regular,Before,SF Bay Area,Overnight,5,0,667,21694.165,11395.1,5209.453535
+Regular,Before,SF Bay Area,Overnight,5,1,299,10452.915,5132.15,2510.567119
+Regular,Before,SF Bay Area,Overnight,6,0,787,24983.274,12802.68,6028.392585
+Regular,Before,SF Bay Area,Overnight,6,1,376,12058.661,6091.35,2900.416051
+Regular,Before,SF Bay Area,Overnight,7,0,970,31247.899,16466.9,7506.462141
+Regular,Before,SF Bay Area,Overnight,7,1,453,14783.45,7495.0199999999995,3547.128926
+Regular,Before,SF Bay Area,Peak,14,0,3103,101253.093,51013.33,24333.023607
+Regular,Before,SF Bay Area,Peak,14,1,1437,46887.175,24509.99,11253.443512
+Regular,Before,SF Bay Area,Peak,15,0,3085,100870.357,51683.81,24212.988655
+Regular,Before,SF Bay Area,Peak,15,1,1410,46881.312,24076.85,11263.52533
+Regular,Before,SF Bay Area,Peak,16,0,3204,106034.294,54412.58,40311.438506
+Regular,Before,SF Bay Area,Peak,16,1,1314,42205.451,21568.06,16046.255368
+Regular,Before,SF Bay Area,Peak,17,0,2956,96699.594,49116.29,36797.90205
+Regular,Before,SF Bay Area,Peak,17,1,1267,40565.806,20676.26,15394.334976
+Regular,Before,SF Bay Area,Peak,18,0,2796,91061.941,47065.68,34613.089092
+Regular,Before,SF Bay Area,Peak,18,1,1141,37407.962,19337.24,14201.918883
+Regular,Before,SF Bay Area,Peak,19,0,2378,75846.035,38843.67,28835.119368
+Regular,Before,SF Bay Area,Peak,19,1,955,30417.09,15267.22,11529.473867
+Regular,Before,SF Bay Area,Peak,20,0,1978,64891.49,33043.15,24686.938991
+Regular,Before,SF Bay Area,Peak,20,1,792,25994.677,13430.71,9881.731265
+Regular,Before,SF Bay Area,Peak,21,0,1598,51571.79,26152.83,12410.908867
+Regular,Before,SF Bay Area,Peak,21,1,699,22436.225,11871.11,5378.315301
+Regular,Before,San Diego,Daytime,8,0,847,27286.037,13962.52,7400.031975
+Regular,Before,San Diego,Daytime,8,1,391,13061.236,6754.79,3541.386552
+Regular,Before,San Diego,Daytime,9,0,1048,31901.813,15703.92,8610.855577
+Regular,Before,San Diego,Daytime,9,1,503,15719.604,7807.46,4259.777237
+Regular,Before,San Diego,Daytime,10,0,1260,42021.198,21658.85,8849.27462
+Regular,Before,San Diego,Daytime,10,1,591,18437.896,9211.49,3890.6076630000002
+Regular,Before,San Diego,Daytime,11,0,1462,45782.456,23645.42,9644.368143
+Regular,Before,San Diego,Daytime,11,1,713,22964.377,11830.08,4848.5429
+Regular,Before,San Diego,Daytime,12,0,1726,55677.195,28219.94,11698.614036
+Regular,Before,San Diego,Daytime,12,1,786,25070.112,13053.71,5292.7670100000005
+Regular,Before,San Diego,Daytime,13,0,1844,60381.288,30113.86,12725.920365
+Regular,Before,San Diego,Daytime,13,1,879,27780.628,14137.26,5867.973631
+Regular,Before,San Diego,Late evening,22,0,817,26842.392,13961.26,7278.858862
+Regular,Before,San Diego,Late evening,22,1,329,10714.389,5459.21,2898.156932
+Regular,Before,San Diego,Late evening,23,0,669,22675.337,11445.34,6133.009335
+Regular,Before,San Diego,Late evening,23,1,243,8332.039,4015.55,2264.883402
+Regular,Before,San Diego,Overnight,0,0,287,9472.422,4808.42,2002.51323
+Regular,Before,San Diego,Overnight,0,1,127,4265.51,2119.06,898.102838
+Regular,Before,San Diego,Overnight,1,0,272,8841.192,4613.37,1855.085859
+Regular,Before,San Diego,Overnight,1,1,133,4599.117,2329.95,965.546791
+Regular,Before,San Diego,Overnight,2,0,317,10465.787,5521.6,2204.178518
+Regular,Before,San Diego,Overnight,2,1,137,4388.674,2253.5,925.133631
+Regular,Before,San Diego,Overnight,3,0,336,10698.065,5550.21,2251.483433
+Regular,Before,San Diego,Overnight,3,1,154,4601.494,2348.75,972.140563
+Regular,Before,San Diego,Overnight,4,0,376,12030.954,6244.53,2537.529925
+Regular,Before,San Diego,Overnight,4,1,174,6150.0689999999995,3157.16,1293.51503
+Regular,Before,San Diego,Overnight,5,0,424,13719.214,6908.83,2894.4219590000002
+Regular,Before,San Diego,Overnight,5,1,201,7078.217,3553.08,1485.202765
+Regular,Before,San Diego,Overnight,6,0,508,15797.729,8077.44,4271.376861
+Regular,Before,San Diego,Overnight,6,1,243,8142.493,4211.92,2196.642168
+Regular,Before,San Diego,Overnight,7,0,583,19142.177,9534.05,5197.039039
+Regular,Before,San Diego,Overnight,7,1,286,8765.146,4507.39,2378.869472
+Regular,Before,San Diego,Peak,14,0,1987,64054.002,32371.39,17367.481747
+Regular,Before,San Diego,Peak,14,1,956,30843.503,16092.18,8348.425984
+Regular,Before,San Diego,Peak,15,0,2059,65151.795,34170.74,17649.735194
+Regular,Before,San Diego,Peak,15,1,956,30766.44,15948.960000000001,8360.000900000001
+Regular,Before,San Diego,Peak,16,0,2109,67712.676,34836.31,25091.31336
+Regular,Before,San Diego,Peak,16,1,863,28217.08,14172.38,10458.816002
+Regular,Before,San Diego,Peak,17,0,1886,62268.735,32176.36,23135.800059
+Regular,Before,San Diego,Peak,17,1,840,26882.772,13763.85,9977.005063
+Regular,Before,San Diego,Peak,18,0,1716,53890.5,27412.46,20010.749775
+Regular,Before,San Diego,Peak,18,1,729,23351.615,12084.04,8670.165209
+Regular,Before,San Diego,Peak,19,0,1537,48588.835,24719.34,18084.384474
+Regular,Before,San Diego,Peak,19,1,666,21109.121,11015.79,7832.776217
+Regular,Before,San Diego,Peak,20,0,1267,40636.721,20541.03,15107.28012
+Regular,Before,San Diego,Peak,20,1,490,15419.265,7836.33,5715.231792
+Regular,Before,San Diego,Peak,21,0,1036,34507.856,17978.5,9334.417356
+Regular,Before,San Diego,Peak,21,1,429,13924.53,7238.08,3766.492895
+Regular,Since,Los Angeles / OC,Daytime,8,0,2447,78309.786,40033.96,10244.100721
+Regular,Since,Los Angeles / OC,Daytime,8,1,706,23062.244,11424.87,3001.801272
+Regular,Since,Los Angeles / OC,Daytime,9,0,2916,93733.455,47230.25,12248.845592
+Regular,Since,Los Angeles / OC,Daytime,9,1,919,29510.345,15319.45,3852.988705
+Regular,Since,Los Angeles / OC,Daytime,10,0,3541,114146.92,57897.82,14908.017863000001
+Regular,Since,Los Angeles / OC,Daytime,10,1,1113,35920.365,18635.03,4691.016812
+Regular,Since,Los Angeles / OC,Daytime,11,0,4255,138316.638,69965.46,18065.356921000002
+Regular,Since,Los Angeles / OC,Daytime,11,1,1252,40522.45,20785.68,5291.43872
+Regular,Since,Los Angeles / OC,Daytime,12,0,5153,166974.557,84930.51,21834.859587000003
+Regular,Since,Los Angeles / OC,Daytime,12,1,1583,50233.569,25291.48,6568.021979
+Regular,Since,Los Angeles / OC,Daytime,13,0,5513,178609.636,91193.63,23361.099477
+Regular,Since,Los Angeles / OC,Daytime,13,1,1657,53847.156,27530.13,7039.316403000001
+Regular,Since,Los Angeles / OC,Late evening,22,0,2291,74158.322,38098.08,14897.654539
+Regular,Since,Los Angeles / OC,Late evening,22,1,849,28405.161,14588.66,5699.742321
+Regular,Since,Los Angeles / OC,Late evening,23,0,1877,61237.115,31133.78,12314.015755
+Regular,Since,Los Angeles / OC,Late evening,23,1,622,20447.739,10397.26,4098.963237
+Regular,Since,Los Angeles / OC,Overnight,0,0,780,24973.148,12798.36,5016.733469
+Regular,Since,Los Angeles / OC,Overnight,0,1,278,8837.469,4426.91,1783.732622
+Regular,Since,Los Angeles / OC,Overnight,1,0,822,25674.807,13053.35,5149.809575
+Regular,Since,Los Angeles / OC,Overnight,1,1,232,7577.834,3677.22,1525.609927
+Regular,Since,Los Angeles / OC,Overnight,2,0,855,27743.901,14386.1,5582.085844
+Regular,Since,Los Angeles / OC,Overnight,2,1,271,8883.162,4639.89,1788.668455
+Regular,Since,Los Angeles / OC,Overnight,3,0,956,29220.019,14717.55,5892.34299
+Regular,Since,Los Angeles / OC,Overnight,3,1,298,9991.255,5020.61,2014.315942
+Regular,Since,Los Angeles / OC,Overnight,4,0,1117,36316.068,18401.8,7291.256617
+Regular,Since,Los Angeles / OC,Overnight,4,1,353,11733.412,6000.8,2353.269152
+Regular,Since,Los Angeles / OC,Overnight,5,0,1260,40842.699,21017.97,8199.591439
+Regular,Since,Los Angeles / OC,Overnight,5,1,385,12606.976,6147.64,2536.929177
+Regular,Since,Los Angeles / OC,Overnight,6,0,1521,49359.167,25504.170000000002,9931.385868
+Regular,Since,Los Angeles / OC,Overnight,6,1,482,15269.237,8121.61,3066.137887
+Regular,Since,Los Angeles / OC,Overnight,7,0,1851,59324.269,30538.78,11938.892732
+Regular,Since,Los Angeles / OC,Overnight,7,1,526,16319.68,8052.85,3289.690805
+Regular,Since,Los Angeles / OC,Peak,14,0,5830,187748.803,95269.0,24536.852890000002
+Regular,Since,Los Angeles / OC,Peak,14,1,1759,57076.912,29052.61,7462.752641
+Regular,Since,Los Angeles / OC,Peak,15,0,6060,197824.655,101474.25,25856.290453
+Regular,Since,Los Angeles / OC,Peak,15,1,1851,61575.126,31460.6,8048.950068
+Regular,Since,Los Angeles / OC,Peak,16,0,5605,180363.688,91815.49,56167.469979
+Regular,Since,Los Angeles / OC,Peak,16,1,1938,62694.935,31981.79,15629.425188
+Regular,Since,Los Angeles / OC,Peak,17,0,5286,169533.235,85379.04,52805.226161
+Regular,Since,Los Angeles / OC,Peak,17,1,1962,64565.91,32859.86,16080.324349
+Regular,Since,Los Angeles / OC,Peak,18,0,4812,154701.16,78753.28,48240.238992
+Regular,Since,Los Angeles / OC,Peak,18,1,1659,54030.561,27772.43,13466.359537
+Regular,Since,Los Angeles / OC,Peak,19,0,4118,133461.982,68050.51,41639.357579
+Regular,Since,Los Angeles / OC,Peak,19,1,1421,45813.794,23120.38,11439.379352
+Regular,Since,Los Angeles / OC,Peak,20,0,3358,109116.486,55093.51,33949.231258
+Regular,Since,Los Angeles / OC,Peak,20,1,1243,40801.175,20725.46,10173.743723
+Regular,Since,Los Angeles / OC,Peak,21,0,2796,91828.316,46477.87,18473.014585
+Regular,Since,Los Angeles / OC,Peak,21,1,1003,31735.953,16213.02,6411.958471
+Regular,Since,SF Bay Area,Daytime,8,0,1499,49271.848,25486.35,11829.716608
+Regular,Since,SF Bay Area,Daytime,8,1,476,15019.302,7952.68,3602.257366
+Regular,Since,SF Bay Area,Daytime,9,0,1945,63330.012,32047.42,11392.36095
+Regular,Since,SF Bay Area,Daytime,9,1,590,19656.337,10187.34,3542.6172269999997
+Regular,Since,SF Bay Area,Daytime,10,0,2309,74798.049,38329.21,13459.562844
+Regular,Since,SF Bay Area,Daytime,10,1,682,22594.684,11780.57,4069.726181
+Regular,Since,SF Bay Area,Daytime,11,0,2806,91441.444,46825.67,16454.084523
+Regular,Since,SF Bay Area,Daytime,11,1,814,26519.089,13667.07,4763.676072
+Regular,Since,SF Bay Area,Daytime,12,0,3130,103304.833,52368.66,18626.904455
+Regular,Since,SF Bay Area,Daytime,12,1,1033,33209.285,16722.53,5962.798185
+Regular,Since,SF Bay Area,Daytime,13,0,3401,111255.103,57124.93,20039.318455
+Regular,Since,SF Bay Area,Daytime,13,1,1086,34875.747,17743.05,6286.108232
+Regular,Since,SF Bay Area,Late evening,22,0,1364,44047.892,22146.19,10575.051341
+Regular,Since,SF Bay Area,Late evening,22,1,480,15479.817000000001,7766.88,3720.190877
+Regular,Since,SF Bay Area,Late evening,23,0,1144,36043.022,18539.08,8667.062456
+Regular,Since,SF Bay Area,Late evening,23,1,397,12432.924,6330.31,2976.992479
+Regular,Since,SF Bay Area,Overnight,0,0,509,16279.001,8465.87,3907.424435
+Regular,Since,SF Bay Area,Overnight,0,1,161,4947.695,2545.92,1188.560918
+Regular,Since,SF Bay Area,Overnight,1,0,512,15848.458,8035.72,3810.389593
+Regular,Since,SF Bay Area,Overnight,1,1,131,4213.317,2243.48,1011.33921
+Regular,Since,SF Bay Area,Overnight,2,0,526,17518.245,8924.87,4202.999247
+Regular,Since,SF Bay Area,Overnight,2,1,153,4894.033,2594.37,1173.31424
+Regular,Since,SF Bay Area,Overnight,3,0,582,19248.899,10070.29,4624.691634
+Regular,Since,SF Bay Area,Overnight,3,1,194,6227.748,3201.0,1495.377563
+Regular,Since,SF Bay Area,Overnight,4,0,661,22142.426,11395.35,5315.509236
+Regular,Since,SF Bay Area,Overnight,4,1,185,6163.561,3092.83,1480.752774
+Regular,Since,SF Bay Area,Overnight,5,0,782,25701.119,13612.15,6169.189403
+Regular,Since,SF Bay Area,Overnight,5,1,242,8009.745,4241.7,1919.427762
+Regular,Since,SF Bay Area,Overnight,6,0,903,29103.463,14967.34,6999.7573
+Regular,Since,SF Bay Area,Overnight,6,1,308,9675.702,4964.5,2331.273454
+Regular,Since,SF Bay Area,Overnight,7,0,1207,38670.766,19767.31,9285.563355
+Regular,Since,SF Bay Area,Overnight,7,1,373,12263.318,6145.11,2948.314217
+Regular,Since,SF Bay Area,Peak,14,0,3726,120546.722,62332.23,28937.96794
+Regular,Since,SF Bay Area,Peak,14,1,1184,38822.05,20106.25,9339.584991
+Regular,Since,SF Bay Area,Peak,15,0,3716,120377.351,61706.33,28950.521344
+Regular,Since,SF Bay Area,Peak,15,1,1172,38953.819,20125.03,9343.694485
+Regular,Since,SF Bay Area,Peak,16,0,3666,120169.778,61374.3,45658.54346
+Regular,Since,SF Bay Area,Peak,16,1,1240,40358.925,20532.12,15365.678053
+Regular,Since,SF Bay Area,Peak,17,0,3241,104772.649,53968.49,39866.706305
+Regular,Since,SF Bay Area,Peak,17,1,1176,38199.624,19746.42,14547.474807
+Regular,Since,SF Bay Area,Peak,18,0,2932,94692.815,48050.37,36062.837349
+Regular,Since,SF Bay Area,Peak,18,1,1114,35599.639,18382.75,13544.035646
+Regular,Since,SF Bay Area,Peak,19,0,2660,85030.658,43266.02,32344.060007
+Regular,Since,SF Bay Area,Peak,19,1,896,29597.264,14894.82,11278.734251
+Regular,Since,SF Bay Area,Peak,20,0,2127,69053.976,35195.63,26259.921354000002
+Regular,Since,SF Bay Area,Peak,20,1,758,24801.986,12841.94,9424.692408
+Regular,Since,SF Bay Area,Peak,21,0,1777,57575.366,29735.55,13810.800303
+Regular,Since,SF Bay Area,Peak,21,1,645,20935.317,10894.4,5041.360815
+Regular,Since,San Diego,Daytime,8,0,974,32156.482,16073.31,8703.703841
+Regular,Since,San Diego,Daytime,8,1,312,10289.0,5326.8,2781.392591
+Regular,Since,San Diego,Daytime,9,0,1245,40443.825,20656.71,10980.612154
+Regular,Since,San Diego,Daytime,9,1,378,12687.779,6654.5,3441.302798
+Regular,Since,San Diego,Daytime,10,0,1497,48599.17,24819.34,10205.491341
+Regular,Since,San Diego,Daytime,10,1,441,13942.866,7080.92,2941.524595
+Regular,Since,San Diego,Daytime,11,0,1807,59084.124,30540.23,12483.076085
+Regular,Since,San Diego,Daytime,11,1,546,17351.994,8490.59,3657.332597
+Regular,Since,San Diego,Daytime,12,0,2010,65652.221,33874.78,13863.727484000001
+Regular,Since,San Diego,Daytime,12,1,637,21401.88,11014.05,4505.051861
+Regular,Since,San Diego,Daytime,13,0,2233,72217.915,36897.0,15229.066426
+Regular,Since,San Diego,Daytime,13,1,724,22180.571,11400.24,4671.284151
+Regular,Since,San Diego,Late evening,22,0,914,29232.945,15392.85,7888.566054
+Regular,Since,San Diego,Late evening,22,1,372,11844.693,6056.53,3210.93002
+Regular,Since,San Diego,Late evening,23,0,712,23435.335,11768.05,6358.690581
+Regular,Since,San Diego,Late evening,23,1,267,8802.496,4681.8,2386.967723
+Regular,Since,San Diego,Overnight,0,0,351,11310.243,6034.91,2377.021095
+Regular,Since,San Diego,Overnight,0,1,104,3386.943,1806.47,712.537458
+Regular,Since,San Diego,Overnight,1,0,327,10523.977,5484.11,2218.285931
+Regular,Since,San Diego,Overnight,1,1,126,4048.308,2135.9,853.912882
+Regular,Since,San Diego,Overnight,2,0,355,11171.094,5746.65,2350.387961
+Regular,Since,San Diego,Overnight,2,1,115,3545.3940000000002,1883.24,750.18196
+Regular,Since,San Diego,Overnight,3,0,385,12473.223,6477.86,2630.772325
+Regular,Since,San Diego,Overnight,3,1,130,4153.003,2234.76,877.337374
+Regular,Since,San Diego,Overnight,4,0,492,15893.54,8372.56,3361.45932
+Regular,Since,San Diego,Overnight,4,1,124,4193.015,2204.92,889.630681
+Regular,Since,San Diego,Overnight,5,0,501,16139.927,8288.21,3400.306689
+Regular,Since,San Diego,Overnight,5,1,162,5169.203,2622.05,1089.640815
+Regular,Since,San Diego,Overnight,6,0,656,21638.213,11352.21,5844.1061150000005
+Regular,Since,San Diego,Overnight,6,1,208,7045.103,3793.25,1897.258455
+Regular,Since,San Diego,Overnight,7,0,767,25187.501,12871.56,6827.59843
+Regular,Since,San Diego,Overnight,7,1,224,7234.379,3798.35,1952.873063
+Regular,Since,San Diego,Peak,14,0,2442,77797.576,39822.21,21062.433024
+Regular,Since,San Diego,Peak,14,1,748,25315.347,13011.74,6868.871479
+Regular,Since,San Diego,Peak,15,0,2431,79919.826,40603.86,21661.255084
+Regular,Since,San Diego,Peak,15,1,815,25985.103,13188.44,7042.821414
+Regular,Since,San Diego,Peak,16,0,2429,78293.627,40174.93,28998.44691
+Regular,Since,San Diego,Peak,16,1,848,26579.335,13732.88,9876.148552
+Regular,Since,San Diego,Peak,17,0,2117,68257.332,34983.11,25321.866464
+Regular,Since,San Diego,Peak,17,1,741,23453.233,12098.9,8693.748026
+Regular,Since,San Diego,Peak,18,0,1960,62474.164,31900.17,23164.782742
+Regular,Since,San Diego,Peak,18,1,729,24024.364,12190.11,8927.800768
+Regular,Since,San Diego,Peak,19,0,1700,55177.534,27967.21,20495.413042
+Regular,Since,San Diego,Peak,19,1,648,21323.443,11155.29,7908.324916
+Regular,Since,San Diego,Peak,20,0,1438,46821.816,24063.98,17394.531172
+Regular,Since,San Diego,Peak,20,1,532,16749.567,8945.72,6204.26157
+Regular,Since,San Diego,Peak,21,0,1149,37761.282,19789.48,10200.509141
+Regular,Since,San Diego,Peak,21,1,428,13828.873,6929.38,3749.604291

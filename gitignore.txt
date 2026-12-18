@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+
+# Snowflake Workspaces preview config (account-specific, not part of the project)
+snowflake.yml
+pyproject.toml

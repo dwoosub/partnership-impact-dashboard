@@ -1,0 +1,151 @@
+site_id,pilot_city,utility_name,winter_on_peak,winter_mid_peak,winter_off_peak,winter_on_peak_price,winter_mid_peak_price,winter_off_peak_price,summer_on_peak,summer_mid_peak,summer_off_peak,summer_on_peak_price,summer_mid_peak_price,summer_off_peak_price
+200129,Los Angeles / OC,Pasadena Water and Power,4pm-9pm,all other hours,8am-4pm,0.32,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+200147,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+200154,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+200175,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+200204,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+200209,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.22,0.15
+200242,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+200257,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.29,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.14
+200290,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+200307,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.22,0.15
+200332,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.22,0.15
+200368,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+200380,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.13,4pm-9pm,all other hours,8am-4pm,0.33,0.22,0.14
+200408,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+200437,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+200451,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+200462,Los Angeles / OC,Burbank Water and Power,4pm-9pm,all other hours,8am-4pm,0.32,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+200479,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+200512,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+200544,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+200562,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+200583,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+200617,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+200625,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+200630,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.13,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+200649,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+200679,Los Angeles / OC,Pasadena Water and Power,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+200706,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.13,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+200719,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.13,4pm-9pm,all other hours,8am-4pm,0.33,0.22,0.14
+200749,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.29,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.14
+200753,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.32,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+200782,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+200811,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.22,0.15
+200846,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+200885,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+200891,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+200922,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.16
+200939,Los Angeles / OC,Pasadena Water and Power,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+200946,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+200961,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+200999,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+201014,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.29,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.14
+201052,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+201089,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+201106,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+201142,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.29,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.14
+201171,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.22,0.15
+201198,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.29,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+201227,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+201255,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+201289,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.29,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+201313,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+201317,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.29,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+201354,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+201377,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.13,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+201395,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+201422,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+201443,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+201470,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.15
+201499,Los Angeles / OC,Los Angeles Dept of Water & Power,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+201523,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.32,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+201532,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.16
+201558,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+201562,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.29,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+201575,Los Angeles / OC,Burbank Water and Power,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.36,0.23,0.15
+201583,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.3,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14
+201618,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.29,0.19,0.12,4pm-9pm,all other hours,8am-4pm,0.32,0.21,0.14
+201638,Los Angeles / OC,Burbank Water and Power,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.35,0.23,0.15
+201645,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.33,0.21,0.14,4pm-9pm,all other hours,8am-4pm,0.37,0.24,0.16
+201651,Los Angeles / OC,Southern California Edison,4pm-9pm,all other hours,8am-4pm,0.31,0.2,0.13,4pm-9pm,all other hours,8am-4pm,0.34,0.22,0.14
+201659,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.4,0.26,0.19,4pm-9pm,all other hours,9am-2pm,0.45,0.29,0.21
+201668,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.36,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19
+201676,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.39,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.44,0.28,0.21
+201705,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.42,0.27,0.2
+201713,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.39,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.44,0.28,0.21
+201717,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.43,0.27,0.2
+201721,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.39,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.44,0.28,0.21
+201728,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.23,0.18,4pm-9pm,all other hours,9am-2pm,0.42,0.26,0.2
+201733,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.36,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.19
+201766,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.2
+201805,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.45,0.28,0.21
+201831,SF Bay Area,"City of Palo Alto Utilities, CA",4pm-9pm,all other hours,9am-2pm,0.37,0.23,0.18,4pm-9pm,all other hours,9am-2pm,0.42,0.26,0.2
+201868,SF Bay Area,Alameda Municipal Power,4pm-9pm,all other hours,9am-2pm,0.39,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.43,0.27,0.21
+201882,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.19
+201920,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.36,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.19
+201953,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.45,0.28,0.21
+201982,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.23,0.18,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.2
+202002,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.19
+202018,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.36,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19
+202041,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.43,0.27,0.2
+202064,SF Bay Area,Alameda Municipal Power,4pm-9pm,all other hours,9am-2pm,0.36,0.22,0.17,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19
+202086,SF Bay Area,Alameda Municipal Power,4pm-9pm,all other hours,9am-2pm,0.36,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19
+202109,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.23,0.18,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.2
+202131,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.39,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.44,0.28,0.21
+202138,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.39,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.43,0.27,0.2
+202153,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.36,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.19
+202166,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.42,0.27,0.2
+202173,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.39,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.44,0.28,0.21
+202207,SF Bay Area,Alameda Municipal Power,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.43,0.27,0.2
+202240,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.39,0.25,0.18,4pm-9pm,all other hours,9am-2pm,0.44,0.28,0.21
+202261,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.42,0.27,0.2
+202284,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.42,0.26,0.2
+202299,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.2
+202322,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.45,0.28,0.21
+202335,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.42,0.27,0.2
+202373,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.39,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.43,0.27,0.21
+202408,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.41,0.26,0.2
+202444,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.43,0.27,0.2
+202466,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.37,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.42,0.26,0.2
+202488,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.45,0.28,0.21
+202520,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.39,0.25,0.19,4pm-9pm,all other hours,9am-2pm,0.44,0.28,0.21
+202531,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.43,0.27,0.2
+202554,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.38,0.24,0.18,4pm-9pm,all other hours,9am-2pm,0.43,0.27,0.2
+202558,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.36,0.22,0.17,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19
+202564,SF Bay Area,Pacific Gas & Electric,4pm-9pm,all other hours,9am-2pm,0.36,0.23,0.17,4pm-9pm,all other hours,9am-2pm,0.4,0.25,0.19
+202593,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.35,0.26,0.2,4pm-9pm,all other hours,see rate file,0.39,0.29,0.22
+202605,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.38,0.28,0.22,4pm-9pm,all other hours,see rate file,0.43,0.31,0.24
+202633,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.38,0.28,0.22,4pm-9pm,all other hours,see rate file,0.43,0.31,0.24
+202651,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.37,0.27,0.21,4pm-9pm,all other hours,see rate file,0.41,0.3,0.23
+202655,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.38,0.28,0.22,4pm-9pm,all other hours,see rate file,0.43,0.31,0.24
+202661,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.37,0.27,0.21,4pm-9pm,all other hours,see rate file,0.42,0.3,0.24
+202664,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.39,0.29,0.22,4pm-9pm,all other hours,see rate file,0.44,0.32,0.25
+202683,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.4,0.29,0.22,4pm-9pm,all other hours,see rate file,0.44,0.32,0.25
+202703,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.35,0.25,0.2,4pm-9pm,all other hours,see rate file,0.39,0.28,0.22
+202726,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.36,0.26,0.21,4pm-9pm,all other hours,see rate file,0.41,0.3,0.23
+202752,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.35,0.25,0.2,4pm-9pm,all other hours,see rate file,0.39,0.28,0.22
+202770,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.39,0.28,0.22,4pm-9pm,all other hours,see rate file,0.44,0.32,0.25
+202799,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.35,0.26,0.2,4pm-9pm,all other hours,see rate file,0.39,0.29,0.22
+202813,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.38,0.28,0.22,4pm-9pm,all other hours,see rate file,0.42,0.31,0.24
+202848,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.39,0.28,0.22,4pm-9pm,all other hours,see rate file,0.43,0.32,0.25
+202857,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.35,0.25,0.2,4pm-9pm,all other hours,see rate file,0.39,0.28,0.22
+202874,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.37,0.27,0.21,4pm-9pm,all other hours,see rate file,0.42,0.31,0.24
+202911,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.39,0.28,0.22,4pm-9pm,all other hours,see rate file,0.44,0.32,0.25
+202932,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.39,0.28,0.22,4pm-9pm,all other hours,see rate file,0.43,0.32,0.25
+202960,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.38,0.28,0.22,4pm-9pm,all other hours,see rate file,0.43,0.31,0.24
+202989,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.39,0.28,0.22,4pm-9pm,all other hours,see rate file,0.44,0.32,0.25
+203015,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.35,0.25,0.2,4pm-9pm,all other hours,see rate file,0.39,0.28,0.22
+203045,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.36,0.26,0.2,4pm-9pm,all other hours,see rate file,0.4,0.29,0.23
+203053,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.39,0.29,0.22,4pm-9pm,all other hours,see rate file,0.44,0.32,0.25
+203060,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.35,0.26,0.2,4pm-9pm,all other hours,see rate file,0.39,0.29,0.22
+203095,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.35,0.25,0.2,4pm-9pm,all other hours,see rate file,0.39,0.29,0.22
+203132,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.39,0.29,0.22,4pm-9pm,all other hours,see rate file,0.44,0.32,0.25
+203171,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.39,0.29,0.22,4pm-9pm,all other hours,see rate file,0.44,0.32,0.25
+203201,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.37,0.27,0.21,4pm-9pm,all other hours,see rate file,0.41,0.3,0.23
+203220,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.38,0.28,0.22,4pm-9pm,all other hours,see rate file,0.43,0.31,0.24
+203246,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.37,0.27,0.21,4pm-9pm,all other hours,see rate file,0.42,0.31,0.24
+203255,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.38,0.28,0.22,4pm-9pm,all other hours,see rate file,0.43,0.31,0.24
+203288,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.37,0.27,0.21,4pm-9pm,all other hours,see rate file,0.41,0.3,0.23
+203324,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.37,0.27,0.21,4pm-9pm,all other hours,see rate file,0.42,0.31,0.24
+203338,San Diego,San Diego Gas & Electric,4pm-9pm,all other hours,see rate file,0.38,0.28,0.22,4pm-9pm,all other hours,see rate file,0.43,0.31,0.24
